@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T12:45:27.133Z",
+  "generated_at": "2026-11-29T12:44:43.367Z",
   "generator": "Monz Trader scheduled research (trader-skill)",
   "disclaimer": "Research summary built from cited public sources and a rules-based price model. Not financial advice.",
   "assets": [
@@ -10,8 +10,8 @@
       "market": "ASE",
       "held": true,
       "data_gaps": [
-        "No ASE session since Thu 26 Nov (Fri/Sat closed); latest close unchanged from the previous run",
-        "exchange.jo and CoinGecko/stooq fetches were not permitted this run; no new closes were needed for ASE",
+        "exchange.jo page fetched 29 Nov still showed 26 Nov as the latest session (no 29 Nov row yet); price unchanged from the previous run",
+        "OPEC+ 29 Nov outcome not yet confirmed by a fetched source",
         "no new JPMC-specific news or disclosures found this run",
         "no named analyst coverage"
       ],
@@ -19,8 +19,8 @@
       "price": {
         "value": 13.1,
         "as_of": "2026-11-26",
-        "source": "Amman Stock Exchange company historical page, Performance Indicators block dated 26/11/2026 (Closing Price 13.10; Last Closing 13.25 = prior session, 25 Nov); earlier closes from prior runs",
-        "url": "https://www.ase.com.jo/en/company_historical/JOPH?page=0",
+        "source": "Amman Stock Exchange company historical page (fetched 29 Nov 2026): Performance Indicators block still dated 26/11/2026, Closing Price 13.10, Last Closing 13.25; last five rows match; earlier closes from prior runs",
+        "url": "https://www.exchange.jo/en/company_historical/JOPH",
         "points": 115
       },
       "series": [
@@ -616,6 +616,13 @@
       ],
       "news": [
         {
+          "date": "2026-11-29",
+          "headline": "OPEC+ meets online 29 Nov to set 2027 quotas; delegates cited by Bloomberg say current quotas could be kept for January; Iraq disputes its capacity assessment",
+          "source": "Kuwait Times (AFP)",
+          "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
+          "impact": "neutral"
+        },
+        {
           "date": "2026-11-26",
           "headline": "Brent rises for a 3rd session above $95 on rising Mideast tensions; OPEC+ ministers meet 29 Nov on 2027 output policy",
           "source": "Trading Economics (Brent news stream)",
@@ -656,18 +663,18 @@
       "market": "ASE",
       "held": true,
       "data_gaps": [
-        "No ASE session since Thu 26 Nov (Fri/Sat closed); latest close unchanged from the previous run",
-        "exchange.jo fetch not permitted this run, so the 26 Nov close was not re-checked",
+        "very thin OTC trade (6,407 shares on 29 Nov)",
+        "Q3 2026 results not found",
         "no new RJ-specific news found this run",
         "no named analyst coverage"
       ],
       "currency": "JOD",
       "price": {
         "value": 0.52,
-        "as_of": "2026-11-26",
-        "source": "Amman Stock Exchange company historical page (OTC), Performance Indicators block dated 26/11/2026: Closing Price 0.52, Last Closing 0.52, Change 0.00; earlier closes from prior runs",
-        "url": "https://exchange.jo/en/company_historical/RJAL?page=1",
-        "points": 132
+        "as_of": "2026-11-29",
+        "source": "Amman Stock Exchange company historical page (OTC), Performance Indicators block dated 29/11/2026: Closing Price 0.52, Last Closing 0.52, Change 0.00 (6,407 shares); 24/11 row (0.52) added; earlier closes from prior runs",
+        "url": "https://www.exchange.jo/en/company_historical/RJAL",
+        "points": 134
       },
       "series": [
         [
@@ -1191,19 +1198,27 @@
           0.52
         ],
         [
+          "2026-11-24",
+          0.52
+        ],
+        [
           "2026-11-25",
           0.52
         ],
         [
           "2026-11-26",
           0.52
+        ],
+        [
+          "2026-11-29",
+          0.52
         ]
       ],
       "technical": {
         "strategy": "trend",
         "action": "REDUCE",
-        "score": -19,
-        "confidence": 66,
+        "score": -20,
+        "confidence": 67,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1214,38 +1229,38 @@
         },
         "indicators": {
           "price": 0.52,
-          "sma20": 0.526,
-          "sma50": 0.5292000000000001,
+          "sma20": 0.5249999999999999,
+          "sma50": 0.529,
           "sma200": null,
-          "rsi14": 36.396356292259625,
-          "macd": -0.0025452869676587664,
-          "macdSignal": -0.0016869777564581549,
-          "macdHist": -0.0008583092112006115,
-          "bbUpper": 0.5360524937990008,
-          "bbLower": 0.5159475062009993,
-          "bbPctB": 0.2015665903421694,
+          "rsi14": 36.39635629225964,
+          "macd": -0.0025495666848301957,
+          "macdSignal": -0.0019998303737633243,
+          "macdHist": -0.0005497363110668714,
+          "bbUpper": 0.5352597835208515,
+          "bbLower": 0.5147402164791484,
+          "bbPctB": 0.2563301413797814,
           "change20": -1.8867924528301883,
           "change60": 1.9607843137254832,
-          "volAnnualPct": 23.20823530466185,
+          "volAnnualPct": 23.028581738659867,
           "support": 0.51,
           "resistance": 0.57,
           "maxDrawdownPct": -8.771929824561397,
           "flatDaysPct": 75,
-          "points": 132
+          "points": 134
         },
         "factors": {
-          "trend": -26.25526544245803,
+          "trend": -27.853870158145718,
           "momentum": -18.625601183869787,
           "meanReversion": 0,
-          "risk": 5.375294086014446,
+          "risk": 5.9142547840204,
           "liquidity": -90,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -7.876579632737409,
+          "trend": -8.356161047443715,
           "momentum": -4.656400295967447,
           "meanReversion": 0,
-          "risk": 0.8062941129021668,
+          "risk": 0.88713821760306,
           "liquidity": -9,
           "portfolio": 1.5
         },
@@ -1317,6 +1332,13 @@
       ],
       "news": [
         {
+          "date": "2026-11-29",
+          "headline": "OPEC+ meets online 29 Nov to set 2027 quotas; delegates cited by Bloomberg say current quotas could be kept for January; Iraq disputes its capacity assessment",
+          "source": "Kuwait Times (AFP)",
+          "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
+          "impact": "neutral"
+        },
+        {
           "date": "2026-11-26",
           "headline": "Brent rises for a 3rd session above $95 on rising Mideast tensions; OPEC+ ministers meet 29 Nov on 2027 output policy",
           "source": "Trading Economics (Brent news stream)",
@@ -1350,8 +1372,8 @@
         "action": "REDUCE",
         "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 66,
-        "thesis": "RJAL was unchanged at 0.52 JOD on 26 Nov in very thin OTC trade, just under its 20- and 50-day averages with weak momentum, so the model keeps REDUCE. Q3 results are still not published, the Belgrade launch slipped to late 2027, and Brent climbing back above $95 raises fuel costs; new Beijing and Makhachkala routes are small positives.",
+        "confidence": 67,
+        "thesis": "RJAL closed unchanged at 0.52 JOD on 29 Nov in very thin OTC trade, just under its 20- and 50-day averages with weak momentum. Q3 results are still not published, the Belgrade launch slipped to late 2027, and higher fuel costs are a headwind; new Beijing and Makhachkala routes are small positives.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1380,22 +1402,18 @@
       "market": "GOLD",
       "held": true,
       "data_gaps": [
-        "CoinGecko API fetch not permitted this run; 27 Nov close taken from Coinranking's 'Yesterday' row (its timezone is not stated); CoinGlass still showed 27 Nov 'In progress' at $3,657.5 (0.1% higher)",
-        "no new gold news articles dated 27 Nov 2026 could be opened this run (Kitco listing page empty)"
+        "CoinGecko API fetch not permitted this run; 28 Nov close from CoinGlass (UTC daily rows); weekend PAXG trade is thinner than spot gold",
+        "no new gold-specific macro news fetched for the weekend"
       ],
       "currency": "JOD",
       "price": {
-        "value": 83.27,
-        "as_of": "2026-11-27",
-        "source": "Coinranking PAXG historical data ('Yesterday' close $3,653.02 = 27 Nov 2026 UTC, converted to JOD/g 24K at 0.709/31.1034768; CoinGlass 27 Nov row still 'In progress' at $3,657.5); earlier closes from prior runs (CoinGlass)",
-        "url": "https://coinranking.com/coin/YRTkUcMi+paxgold-paxg/historical-data",
-        "points": 261
+        "value": 83.19,
+        "as_of": "2026-11-28",
+        "source": "CoinGlass PAXG historical data: 28 Nov 2026 close $3,649.3 (29 Nov row in progress), converted to JOD/g 24K at 0.709/31.1034768; earlier closes from prior runs (Coinranking/CoinGlass)",
+        "url": "https://www.coinglass.com/currencies/PAXG/historical-data",
+        "points": 260
       },
       "series": [
-        [
-          "2026-02-21",
-          117.19
-        ],
         [
           "2026-02-22",
           118.24
@@ -2431,72 +2449,77 @@
         [
           "2026-11-27",
           83.27
+        ],
+        [
+          "2026-11-28",
+          83.19
         ]
       ],
       "technical": {
         "strategy": "balanced",
-        "action": "REDUCE",
-        "score": -16,
-        "confidence": 66,
+        "action": "HOLD",
+        "score": -10,
+        "confidence": 64,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 73.31338385975616,
-          "stop": 93.22661614024383,
-          "riskReward": 1,
+          "target": 95.56,
+          "stop": 80.49,
+          "riskReward": null,
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 83.27,
-          "sma20": 85.76050000000001,
-          "sma50": 89.9852,
-          "sma200": 95.80205,
-          "rsi14": 40.56788360517198,
-          "macd": -2.7034317663395626,
-          "macdSignal": -2.576813539467623,
-          "macdHist": -0.12661822687193958,
-          "bbUpper": 94.61060728451179,
-          "bbLower": 76.91039271548823,
-          "bbPctB": 0.3592954910072934,
-          "change20": -10.114421416234897,
-          "change60": -11.71543681085666,
-          "volAnnualPct": 25.276090633845516,
+          "price": 83.19,
+          "sma20": 85.30300000000001,
+          "sma50": 89.7402,
+          "sma200": 95.68095000000001,
+          "rsi14": 40.35306785511737,
+          "macd": -2.507381241937537,
+          "macdSignal": -2.56292709332022,
+          "macdHist": 0.055545851382682976,
+          "bbUpper": 93.65288080595671,
+          "bbLower": 76.95311919404331,
+          "bbPctB": 0.37347124772771434,
+          "change20": -9.909031838856407,
+          "change60": -12.935635792778655,
+          "volAnnualPct": 25.185300713084263,
           "support": 80.49,
           "resistance": 95.56,
           "maxDrawdownPct": -32.053013675502285,
           "flatDaysPct": 3.3333333333333335,
-          "points": 261
+          "points": 260
         },
         "factors": {
-          "trend": -97.89324944472793,
-          "momentum": -78.43087362171332,
-          "meanReversion": 32.02256152663245,
-          "risk": -0.8282719015365494,
+          "trend": -98.33563598723254,
+          "momentum": -40.50739894098294,
+          "meanReversion": 31.709055498543723,
+          "risk": -0.5559021392527903,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -19.578649888945584,
-          "momentum": -11.764631043256998,
-          "meanReversion": 11.207896534321357,
-          "risk": -0.1242407852304824,
+          "trend": -19.667127197446508,
+          "momentum": -6.07610984114744,
+          "meanReversion": 11.098169424490301,
+          "risk": -0.08338532088791854,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 7.5%",
+            "price below 50-day average by 7.3%",
             "below 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -10.1%",
-            "60-day change -11.7%",
-            "MACD below its signal line"
+            "20-day change -9.9%",
+            "60-day change -12.9%",
+            "MACD above its signal line",
+            "MACD just crossed up"
           ],
           "meanReversion": [
-            "RSI 41: below the middle (a dip)",
-            "at 36% of its Bollinger band (0% = lower band)"
+            "RSI 40: below the middle (a dip)",
+            "at 37% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
             "annualised volatility 25%",
@@ -2509,13 +2532,12 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 7.5%. Also, 20-day change -10.1%. Volatility is 25% a year; recent range 80.49–95.56 JOD.",
+        "thesis": "The trend is negative: price below 50-day average by 7.3%. Also, 20-day change -9.9%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 25% a year; recent range 80.49–95.56 JOD.",
         "risks": [
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 93.23 JOD",
-          "price recovering above the 50-day average (89.99)"
+          "a close above 95.56 (breakout) or below 80.49 (breakdown)"
         ]
       },
       "fundamentals": [
@@ -2602,17 +2624,17 @@
         }
       ],
       "recommendation": {
-        "action": "REDUCE",
-        "technical_action": "REDUCE",
+        "action": "HOLD",
+        "technical_action": "HOLD",
         "changed_reason": null,
-        "confidence": 66,
-        "thesis": "Gold rebounded about 2.7% on 27 Nov to roughly 83.3 JOD/g (PAXG $3,653), but it is still below its 20-day (85.8), 50-day (90.0) and 200-day (95.8) averages with negative momentum, so the balanced model moves from HOLD to REDUCE. The macro backdrop from last week (Fed hike odds, firm dollar) remains the main headwind; a sustained move back above the 20-day average would ease the downtrend.",
+        "confidence": 64,
+        "thesis": "Gold (PAXG) held its Friday rebound over the weekend, closing 28 Nov near $3,649 (about 83.2 JOD/g). It is still below its 20-, 50- and 200-day averages, but MACD has just crossed above its signal line, so the balanced model moves from REDUCE back to HOLD. Fed-hike expectations for December and a firm dollar remain the main headwinds; a close below the 80.49 stop would resume the downtrend.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 73.31338385975616,
-          "stop": 93.22661614024383,
-          "riskReward": 1,
+          "target": 95.56,
+          "stop": 80.49,
+          "riskReward": null,
           "horizon": "3–6 weeks"
         },
         "risks": [
@@ -2621,8 +2643,7 @@
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 93.23 JOD",
-          "price recovering above the 50-day average (89.99)"
+          "a close above 95.56 (breakout) or below 80.49 (breakdown)"
         ]
       }
     },
@@ -2632,8 +2653,9 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "stooq CSV not permitted this run; 27 Nov close taken from the FinancialContent last trade at the 1:00 PM half-day close (not labelled 'close')",
-        "no new ASML-specific news dated 26-28 Nov found"
+        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
+        "no new company-specific news found over the weekend",
+        "stooq CSV not permitted this run"
       ],
       "currency": "USD",
       "price": {
@@ -2641,7 +2663,7 @@
         "as_of": "2026-11-27",
         "source": "FinancialContent (WSJ markets) quote page: last trade 1,325.82 at 1:00 PM EST 27 Nov 2026 (half-day session close), +22.74 (+1.75%), Prev. Close 1,303.08; earlier closes from prior runs",
         "url": "https://markets.financialcontent.com/wss/quote?Symbol=nq%3Aasml",
-        "points": 261
+        "points": 260
       },
       "series": [
         [
@@ -3703,10 +3725,10 @@
           "sma20": 1439.4230000000002,
           "sma50": 1606.0782000000004,
           "sma200": 1599.4006000000008,
-          "rsi14": 38.5024223325327,
-          "macd": -82.92120587709974,
-          "macdSignal": -76.85816424208983,
-          "macdHist": -6.06304163500991,
+          "rsi14": 38.50242235839776,
+          "macd": -82.92120588914008,
+          "macdSignal": -76.85816425979627,
+          "macdHist": -6.0630416293438145,
           "bbUpper": 1650.125145878714,
           "bbLower": 1228.7208541212865,
           "bbPctB": 0.23041802795545932,
@@ -3717,12 +3739,12 @@
           "resistance": 1867.31,
           "maxDrawdownPct": -36.35294354190124,
           "flatDaysPct": 0,
-          "points": 261
+          "points": 260
         },
         "factors": {
           "trend": -100,
           "momentum": -85,
-          "meanReversion": 44.91886249134069,
+          "meanReversion": 44.91886242667805,
           "risk": -85.6857484942934,
           "liquidity": 30,
           "portfolio": 30
@@ -3730,7 +3752,7 @@
         "contributions": {
           "trend": -20,
           "momentum": -12.75,
-          "meanReversion": 15.721601871969241,
+          "meanReversion": 15.721601849337317,
           "risk": -12.85286227414401,
           "liquidity": 3,
           "portfolio": 1.5
@@ -3908,8 +3930,9 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "stooq CSV not permitted this run; 27 Nov close from StockScan text (no daily table shown)",
-        "no 23 Nov close in the series (carried over from prior runs)"
+        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
+        "no new company-specific news found over the weekend",
+        "stooq CSV not permitted this run"
       ],
       "currency": "USD",
       "price": {
@@ -3917,7 +3940,7 @@
         "as_of": "2026-11-27",
         "source": "StockScan price history: latest closing price 'as of November 27, 2026, is $66.90' (+1.20, +1.83%); earlier closes from prior runs",
         "url": "https://stockscan.io/stocks/HLAL/price-history",
-        "points": 261
+        "points": 260
       },
       "series": [
         [
@@ -4979,10 +5002,10 @@
           "sma20": 68.76050000000001,
           "sma50": 72.323006,
           "sma200": 68.997621,
-          "rsi14": 41.75542262203679,
-          "macd": -1.892507249786675,
-          "macdSignal": -1.6855187819498325,
-          "macdHist": -0.20698846783684255,
+          "rsi14": 41.75542265606353,
+          "macd": -1.8925072494833302,
+          "macdSignal": -1.6855187815037105,
+          "macdHist": -0.20698846797961967,
           "bbUpper": 73.77201543421434,
           "bbLower": 63.748984565785676,
           "bbPctB": 0.31437750472660414,
@@ -4993,12 +5016,12 @@
           "resistance": 76.54,
           "maxDrawdownPct": -17.768487065586637,
           "flatDaysPct": 0,
-          "points": 261
+          "points": 260
         },
         "factors": {
           "trend": -67.16803233824889,
           "momentum": -68.62991816436178,
-          "meanReversion": 31.748793161311777,
+          "meanReversion": 31.748793076244926,
           "risk": 10.256223546835795,
           "liquidity": 30,
           "portfolio": 30
@@ -5006,7 +5029,7 @@
         "contributions": {
           "trend": -13.43360646764978,
           "momentum": -10.294487724654267,
-          "meanReversion": 11.112077606459122,
+          "meanReversion": 11.112077576685724,
           "risk": 1.5384335320253693,
           "liquidity": 3,
           "portfolio": 1.5
@@ -5143,7 +5166,9 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "stooq CSV not permitted this run; 27 Nov close from Yahoo Finance quote page"
+        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
+        "no new company-specific news found over the weekend",
+        "stooq CSV not permitted this run"
       ],
       "currency": "USD",
       "price": {
@@ -5151,7 +5176,7 @@
         "as_of": "2026-11-27",
         "source": "Yahoo Finance quote: 'At close: November 27 at 1:00:00 PM EST' 54.63 (+0.84, +1.56%), previous close 53.79; earlier closes from prior runs",
         "url": "https://finance.yahoo.com/quote/spus/",
-        "points": 261
+        "points": 260
       },
       "series": [
         [
@@ -6213,10 +6238,10 @@
           "sma20": 55.9735,
           "sma50": 58.28173199999999,
           "sma200": 55.7081045,
-          "rsi14": 42.811625755960534,
-          "macd": -1.2876363757033644,
-          "macdSignal": -1.1483642342669789,
-          "macdHist": -0.13927214143638555,
+          "rsi14": 42.81162575068108,
+          "macd": -1.2876363756363673,
+          "macdSignal": -1.148364234168457,
+          "macdHist": -0.13927214146791034,
           "bbUpper": 59.63763786801063,
           "bbLower": 52.309362131989374,
           "bbPctB": 0.3166690162330836,
@@ -6227,12 +6252,12 @@
           "resistance": 61.1232,
           "maxDrawdownPct": -15.54761530809905,
           "flatDaysPct": 0,
-          "points": 261
+          "points": 260
         },
         "factors": {
           "trend": -60.409632622539334,
           "momentum": -62.849010795698206,
-          "meanReversion": 28.97079463611365,
+          "meanReversion": 28.970794649312282,
           "risk": 10.750070822007839,
           "liquidity": 30,
           "portfolio": 30
@@ -6240,7 +6265,7 @@
         "contributions": {
           "trend": -12.081926524507868,
           "momentum": -9.42735161935473,
-          "meanReversion": 10.139778122639777,
+          "meanReversion": 10.139778127259298,
           "risk": 1.6125106233011757,
           "liquidity": 3,
           "portfolio": 1.5
@@ -6377,8 +6402,10 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "stooq CSV not permitted this run; 27 Nov close from the FinancialContent 'Official Closing Price' (timestamp 1:10 PM EST on the half-day session)",
-        "OPEC+ 29 Nov decision on 2027 output still pending at publish time"
+        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
+        "no new company-specific news found over the weekend",
+        "stooq CSV not permitted this run",
+        "OPEC+ 29 Nov decision not yet confirmed by a fetched source"
       ],
       "currency": "USD",
       "price": {
@@ -6386,7 +6413,7 @@
         "as_of": "2026-11-27",
         "source": "FinancialContent quote page: 'Official Closing Price' 160.18, updated 1:10 PM EST 27 Nov 2026 (half-day session), +2.10 (+1.33%), Prev. Close 158.08; earlier closes from prior runs",
         "url": "https://markets.financialcontent.com/stocks/quote?Symbol=xom",
-        "points": 261
+        "points": 260
       },
       "series": [
         [
@@ -7448,10 +7475,10 @@
           "sma20": 165.81400000000002,
           "sma50": 167.90900000000002,
           "sma200": 155.0919,
-          "rsi14": 40.540507197932214,
-          "macd": -3.4467445499494147,
-          "macdSignal": -2.4963588283645146,
-          "macdHist": -0.9503857215849001,
+          "rsi14": 40.54050716392828,
+          "macd": -3.4467445490466844,
+          "macdSignal": -2.4963588270369876,
+          "macdHist": -0.9503857220096967,
           "bbUpper": 180.79048177362728,
           "bbLower": 150.83751822637277,
           "bbPctB": 0.3119050894208954,
@@ -7462,12 +7489,12 @@
           "resistance": 186.08,
           "maxDrawdownPct": -20.111798287345383,
           "flatDaysPct": 0,
-          "points": 261
+          "points": 260
         },
         "factors": {
           "trend": -25.130401793972325,
           "momentum": -58.60470819028935,
-          "meanReversion": 34.93442663991574,
+          "meanReversion": 34.93442672492557,
           "risk": -4.592287356963553,
           "liquidity": 30,
           "portfolio": 30
@@ -7475,7 +7502,7 @@
         "contributions": {
           "trend": -5.026080358794465,
           "momentum": -8.790706228543403,
-          "meanReversion": 12.22704932397051,
+          "meanReversion": 12.22704935372395,
           "risk": -0.6888431035445329,
           "liquidity": 3,
           "portfolio": 1.5
@@ -7567,6 +7594,13 @@
       ],
       "news": [
         {
+          "date": "2026-11-29",
+          "headline": "OPEC+ meets online 29 Nov to set 2027 quotas; delegates cited by Bloomberg say current quotas could be kept for January; Iraq disputes its capacity assessment",
+          "source": "Kuwait Times (AFP)",
+          "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
+          "impact": "neutral"
+        },
+        {
           "date": "2026-11-26",
           "headline": "Brent rises for a 3rd session above $95 on rising Mideast tensions; OPEC+ ministers meet 29 Nov on 2027 output policy",
           "source": "Trading Economics (Brent news stream)",
@@ -7593,13 +7627,6 @@
           "source": "ExxonMobil IR",
           "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1215/exxonmobil-cash-tender-offers-to-purchase-certain",
           "impact": "neutral"
-        },
-        {
-          "date": "2026-11-17",
-          "headline": "ExxonMobil starts first oil at Uaru in Guyana, lifting installed capacity there to 1.1m b/d",
-          "source": "OilPrice.com",
-          "url": "https://oilprice.com/Energy/Energy-General/Brent-Stuck-Near-93-as-Hormuz-Tanker-Attacks-Offset-Gulf-Export-Surge.html",
-          "impact": "positive"
         }
       ],
       "analysts": [
