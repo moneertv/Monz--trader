@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T12:44:43.367Z",
+  "generated_at": "2026-11-30T12:44:11.527Z",
   "generator": "Monz Trader scheduled research (trader-skill)",
   "disclaimer": "Research summary built from cited public sources and a rules-based price model. Not financial advice.",
   "assets": [
@@ -10,18 +10,17 @@
       "market": "ASE",
       "held": true,
       "data_gaps": [
-        "exchange.jo page fetched 29 Nov still showed 26 Nov as the latest session (no 29 Nov row yet); price unchanged from the previous run",
-        "OPEC+ 29 Nov outcome not yet confirmed by a fetched source",
+        "no 30 Nov session row on exchange.jo at fetch time (latest 29 Nov)",
         "no new JPMC-specific news or disclosures found this run",
         "no named analyst coverage"
       ],
       "currency": "JOD",
       "price": {
-        "value": 13.1,
-        "as_of": "2026-11-26",
-        "source": "Amman Stock Exchange company historical page (fetched 29 Nov 2026): Performance Indicators block still dated 26/11/2026, Closing Price 13.10, Last Closing 13.25; last five rows match; earlier closes from prior runs",
+        "value": 13.17,
+        "as_of": "2026-11-29",
+        "source": "Amman Stock Exchange company historical page (fetched 30 Nov 2026): Performance Indicators 29/11/2026 Closing Price 13.17, Last Closing 13.10, Change +0.07; daily rows 02/11-26/11 match the stored series; earlier closes from prior runs",
         "url": "https://www.exchange.jo/en/company_historical/JOPH",
-        "points": 115
+        "points": 116
       },
       "series": [
         [
@@ -483,74 +482,78 @@
         [
           "2026-11-26",
           13.1
+        ],
+        [
+          "2026-11-29",
+          13.17
         ]
       ],
       "technical": {
         "strategy": "trend",
         "action": "REDUCE",
-        "score": -25,
-        "confidence": 81,
+        "score": -22,
+        "confidence": 80,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 11.391947891787844,
-          "stop": 14.808052108212156,
+          "target": 11.531554508000022,
+          "stop": 14.808445491999978,
           "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 13.1,
-          "sma20": 13.342000000000002,
-          "sma50": 14.4518,
+          "price": 13.17,
+          "sma20": 13.347999999999999,
+          "sma50": 14.394399999999997,
           "sma200": null,
-          "rsi14": 36.78502681272337,
-          "macd": -0.3320238651406502,
-          "macdSignal": -0.37523068340171545,
-          "macdHist": 0.04320681826106526,
-          "bbUpper": 14.072064164447571,
-          "bbLower": 12.611935835552433,
-          "bbPctB": 0.33426114320847333,
-          "change20": -2.23880597014926,
-          "change60": -17.08860759493671,
-          "volAnnualPct": 26.593456768879403,
+          "rsi14": 38.90362965508938,
+          "macd": -0.3158871440225379,
+          "macdSignal": -0.36336197552588,
+          "macdHist": 0.047474831503342085,
+          "bbUpper": 14.069886417658623,
+          "bbLower": 12.626113582341375,
+          "bbPctB": 0.37671190671703847,
+          "change20": 0.9195402298850519,
+          "change60": -17.790262172284642,
+          "volAnnualPct": 26.497955369211994,
           "support": 12.75,
           "resistance": 16.3,
           "maxDrawdownPct": -25.438596491228072,
           "flatDaysPct": 3.3333333333333335,
-          "points": 115
+          "points": 116
         },
         "factors": {
           "trend": -85,
-          "momentum": -23.95522388059704,
+          "momentum": -11.321839080459792,
           "meanReversion": 0,
-          "risk": -4.780370306638208,
+          "risk": -4.493866107635981,
           "liquidity": 53.333333333333336,
           "portfolio": 30
         },
         "contributions": {
           "trend": -25.5,
-          "momentum": -5.988805970149261,
+          "momentum": -2.830459770114948,
           "meanReversion": 0,
-          "risk": -0.7170555459957312,
+          "risk": -0.6740799161453971,
           "liquidity": 5.333333333333334,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 9.4%",
+            "price below 50-day average by 8.5%",
             "20-day average below 50-day",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -2.2%",
-            "60-day change -17.1%",
+            "20-day change +0.9%",
+            "60-day change -17.8%",
             "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 37: neutral"
+            "RSI 39: neutral"
           ],
           "risk": [
-            "annualised volatility 27%",
+            "annualised volatility 26%",
             "max drawdown -25% over the period"
           ],
           "liquidity": [
@@ -560,14 +563,14 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 9.4%. Also, 20-day change -2.2%. Volatility is 27% a year; recent range 12.75–16.30 JOD.",
+        "thesis": "The trend is negative: price below 50-day average by 8.5%. Also, 20-day change +0.9%. Volatility is 26% a year; recent range 12.75–16.30 JOD.",
         "risks": [
           "no company financials are included in this score",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
           "a close above 14.81 JOD",
-          "price recovering above the 50-day average (14.45)"
+          "price recovering above the 50-day average (14.39)"
         ]
       },
       "fundamentals": [
@@ -617,9 +620,9 @@
       "news": [
         {
           "date": "2026-11-29",
-          "headline": "OPEC+ meets online 29 Nov to set 2027 quotas; delegates cited by Bloomberg say current quotas could be kept for January; Iraq disputes its capacity assessment",
-          "source": "Kuwait Times (AFP)",
-          "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
+          "headline": "OPEC+ fails to agree 2027 output policy after Iraq holds up capacity assessment; targets for the subsequent period deferred to the June 2027 meeting. Rystad sees a 5m bpd oil surplus next year",
+          "source": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
           "impact": "neutral"
         },
         {
@@ -635,13 +638,13 @@
         "action": "REDUCE",
         "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 81,
-        "thesis": "JOPH closed 13.25 JOD on 25 Nov and 13.10 on 26 Nov, still below its 20-day (13.34) and falling 50-day (14.45) averages, so the trend model keeps REDUCE. Nine-month profit remains solid but down year on year on higher input costs, and no new company disclosures were found. Brent rebounding above $95 on Mideast tensions would lift sulfur and energy costs again.",
+        "confidence": 80,
+        "thesis": "JOPH closed 13.17 JOD on 29 Nov (+0.07), still below its 20-day (13.35) and falling 50-day (14.39) averages, so the trend model keeps REDUCE. Nine-month profit is solid but down year on year on input costs, and no new company disclosures were found. OPEC+ deferring its 2027 quota decision leaves oil, and so sulfur and energy costs, driven by Mideast headlines.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 11.391947891787844,
-          "stop": 14.808052108212156,
+          "target": 11.531554508000022,
+          "stop": 14.808445491999978,
           "riskReward": 1,
           "horizon": "3–6 weeks"
         },
@@ -653,7 +656,7 @@
         ],
         "invalidation": [
           "a close above 14.81 JOD",
-          "price recovering above the 50-day average (14.45)"
+          "price recovering above the 50-day average (14.39)"
         ]
       }
     },
@@ -663,16 +666,16 @@
       "market": "ASE",
       "held": true,
       "data_gaps": [
-        "very thin OTC trade (6,407 shares on 29 Nov)",
+        "no 30 Nov session row on exchange.jo at fetch time",
+        "very thin OTC trade",
         "Q3 2026 results not found",
-        "no new RJ-specific news found this run",
         "no named analyst coverage"
       ],
       "currency": "JOD",
       "price": {
         "value": 0.52,
         "as_of": "2026-11-29",
-        "source": "Amman Stock Exchange company historical page (OTC), Performance Indicators block dated 29/11/2026: Closing Price 0.52, Last Closing 0.52, Change 0.00 (6,407 shares); 24/11 row (0.52) added; earlier closes from prior runs",
+        "source": "Amman Stock Exchange company historical page (OTC, fetched 30 Nov 2026): Performance Indicators 29/11/2026 Closing Price 0.52, Last Closing 0.52, Change 0.00 (6,407 shares); rows 18/11-29/11 match the stored series; earlier closes from prior runs",
         "url": "https://www.exchange.jo/en/company_historical/RJAL",
         "points": 134
       },
@@ -1333,10 +1336,10 @@
       "news": [
         {
           "date": "2026-11-29",
-          "headline": "OPEC+ meets online 29 Nov to set 2027 quotas; delegates cited by Bloomberg say current quotas could be kept for January; Iraq disputes its capacity assessment",
-          "source": "Kuwait Times (AFP)",
-          "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
-          "impact": "neutral"
+          "headline": "OPEC+ fails to agree 2027 output policy after Iraq holds up capacity assessment; targets for the subsequent period deferred to the June 2027 meeting. Rystad sees a 5m bpd oil surplus next year",
+          "source": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
+          "impact": "positive"
         },
         {
           "date": "2026-11-26",
@@ -1358,13 +1361,6 @@
           "source": "CAPA",
           "url": "https://centreforaviation.com/news/royal-jordanian-to-commence-amman-beijing-service-in-jan-2027-1378881",
           "impact": "neutral"
-        },
-        {
-          "date": "2026-10-30",
-          "headline": "Royal Jordanian to commence Amman-Makhachkala service in Nov-2026",
-          "source": "CAPA",
-          "url": "https://centreforaviation.com/news/royal-jordanian-to-commence-amman-makhachkala-service-in-nov-2026-1377846",
-          "impact": "neutral"
         }
       ],
       "analysts": [],
@@ -1373,7 +1369,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 67,
-        "thesis": "RJAL closed unchanged at 0.52 JOD on 29 Nov in very thin OTC trade, just under its 20- and 50-day averages with weak momentum. Q3 results are still not published, the Belgrade launch slipped to late 2027, and higher fuel costs are a headwind; new Beijing and Makhachkala routes are small positives.",
+        "thesis": "RJAL was unchanged at 0.52 JOD on 29 Nov in thin OTC trade (6,407 shares), just under its 50-day average with weak momentum, so the model keeps REDUCE. Q3 results are still not published and the Belgrade launch slipped to late 2027; OPEC+ failing to agree 2027 policy amid forecasts of an oil surplus is a mild positive for fuel costs.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1402,22 +1398,18 @@
       "market": "GOLD",
       "held": true,
       "data_gaps": [
-        "CoinGecko API fetch not permitted this run; 28 Nov close from CoinGlass (UTC daily rows); weekend PAXG trade is thinner than spot gold",
-        "no new gold-specific macro news fetched for the weekend"
+        "CoinGecko API not used; 29 Nov close from Coinranking (30 Nov row in progress)",
+        "weekend PAXG trade is thinner than spot gold"
       ],
       "currency": "JOD",
       "price": {
-        "value": 83.19,
-        "as_of": "2026-11-28",
-        "source": "CoinGlass PAXG historical data: 28 Nov 2026 close $3,649.3 (29 Nov row in progress), converted to JOD/g 24K at 0.709/31.1034768; earlier closes from prior runs (Coinranking/CoinGlass)",
-        "url": "https://www.coinglass.com/currencies/PAXG/historical-data",
-        "points": 260
+        "value": 83.97,
+        "as_of": "2026-11-29",
+        "source": "Coinranking PAXG historical data (fetched 30 Nov 2026): 29 Nov close $3,683.88 (30 Nov row in progress), converted to JOD/g 24K at 0.709/31.1034768; earlier closes from prior runs (CoinGlass/Coinranking)",
+        "url": "https://coinranking.com/coin/YRTkUcMi+paxgold-paxg/historical-data",
+        "points": 261
       },
       "series": [
-        [
-          "2026-02-22",
-          118.24
-        ],
         [
           "2026-02-23",
           119.8
@@ -2453,73 +2445,76 @@
         [
           "2026-11-28",
           83.19
+        ],
+        [
+          "2026-11-29",
+          83.97
         ]
       ],
       "technical": {
         "strategy": "balanced",
-        "action": "HOLD",
-        "score": -10,
-        "confidence": 64,
+        "action": "REDUCE",
+        "score": -16,
+        "confidence": 66,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 95.56,
-          "stop": 80.49,
-          "riskReward": null,
+          "target": 74.18409649545751,
+          "stop": 93.75590350454249,
+          "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 83.19,
-          "sma20": 85.30300000000001,
-          "sma50": 89.7402,
-          "sma200": 95.68095000000001,
-          "rsi14": 40.35306785511737,
-          "macd": -2.507381241937537,
-          "macdSignal": -2.56292709332022,
-          "macdHist": 0.055545851382682976,
-          "bbUpper": 93.65288080595671,
-          "bbLower": 76.95311919404331,
-          "bbPctB": 0.37347124772771434,
-          "change20": -9.909031838856407,
-          "change60": -12.935635792778655,
-          "volAnnualPct": 25.185300713084263,
+          "price": 83.97,
+          "sma20": 84.80250000000001,
+          "sma50": 89.51140000000001,
+          "sma200": 95.56645,
+          "rsi14": 43.49474672871322,
+          "macd": -2.2629840274050963,
+          "macdSignal": -2.5029384801371957,
+          "macdHist": 0.23995445273209937,
+          "bbUpper": 92.09559659162258,
+          "bbLower": 77.50940340837744,
+          "bbPctB": 0.44292547825595174,
+          "change20": -10.651202383485858,
+          "change60": -11.563981042654037,
+          "volAnnualPct": 25.24708294936719,
           "support": 80.49,
           "resistance": 95.56,
           "maxDrawdownPct": -32.053013675502285,
           "flatDaysPct": 3.3333333333333335,
-          "points": 260
+          "points": 261
         },
         "factors": {
-          "trend": -98.33563598723254,
-          "momentum": -40.50739894098294,
-          "meanReversion": 31.709055498543723,
-          "risk": -0.5559021392527903,
+          "trend": -98.07474727732728,
+          "momentum": -48.12796208530807,
+          "meanReversion": 19.687604482859854,
+          "risk": -0.74124884810157,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -19.667127197446508,
-          "momentum": -6.07610984114744,
-          "meanReversion": 11.098169424490301,
-          "risk": -0.08338532088791854,
+          "trend": -19.614949455465457,
+          "momentum": -7.21919431279621,
+          "meanReversion": 6.890661569000949,
+          "risk": -0.1111873272152355,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 7.3%",
+            "price below 50-day average by 6.2%",
             "below 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -9.9%",
-            "60-day change -12.9%",
-            "MACD above its signal line",
-            "MACD just crossed up"
+            "20-day change -10.7%",
+            "60-day change -11.6%",
+            "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 40: below the middle (a dip)",
-            "at 37% of its Bollinger band (0% = lower band)"
+            "RSI 43: below the middle (a dip)",
+            "at 44% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
             "annualised volatility 25%",
@@ -2532,12 +2527,13 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 7.3%. Also, 20-day change -9.9%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 25% a year; recent range 80.49–95.56 JOD.",
+        "thesis": "The trend is negative: price below 50-day average by 6.2%. Also, 20-day change -10.7%. Volatility is 25% a year; recent range 80.49–95.56 JOD.",
         "risks": [
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 95.56 (breakout) or below 80.49 (breakdown)"
+          "a close above 93.76 JOD",
+          "price recovering above the 50-day average (89.51)"
         ]
       },
       "fundamentals": [
@@ -2579,6 +2575,13 @@
       ],
       "news": [
         {
+          "date": "2026-11-30",
+          "headline": "Gold futures open at $3,684.10 (+2.6% vs Friday open), first weekly gain since 11 Nov; hotter core PCE (3.3%) seen cementing a December Fed hike. 1-month -8.7%, 1-year -12.3%",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html",
+          "impact": "neutral"
+        },
+        {
           "date": "2026-11-27",
           "headline": "Gold nears $3,700 (about $3,675, +~3%) as AI fears ease and holiday lull curbs forced selling",
           "source": "Mitrade AU",
@@ -2605,13 +2608,6 @@
           "source": "Kitco News",
           "url": "https://kitco.com/news/article/2026-11-19/gold-prices-could-fall-another-5-3500-fed-tightening-fears-grow-razaqzada",
           "impact": "negative"
-        },
-        {
-          "date": "2026-11-05",
-          "headline": "Gold ETF flows October 2026: +US$2.7bn, holdings at record 4,275t; Europe leads, North America outflows",
-          "source": "World Gold Council",
-          "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
-          "impact": "positive"
         }
       ],
       "analysts": [
@@ -2624,17 +2620,17 @@
         }
       ],
       "recommendation": {
-        "action": "HOLD",
-        "technical_action": "HOLD",
+        "action": "REDUCE",
+        "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 64,
-        "thesis": "Gold (PAXG) held its Friday rebound over the weekend, closing 28 Nov near $3,649 (about 83.2 JOD/g). It is still below its 20-, 50- and 200-day averages, but MACD has just crossed above its signal line, so the balanced model moves from REDUCE back to HOLD. Fed-hike expectations for December and a firm dollar remain the main headwinds; a close below the 80.49 stop would resume the downtrend.",
+        "confidence": 66,
+        "thesis": "Gold (PAXG) closed 29 Nov at $3,683.88 (about 83.97 JOD/g) and is posting its first weekly gain since 11 Nov, but it is still below its 20-, 50- and 200-day averages and down about 11% over 20 days, so the balanced model slips from HOLD to REDUCE. A hotter core PCE (3.3%) has markets expecting a December Fed hike, the main headwind; a close above 93.76 JOD/g would invalidate the bearish read.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 95.56,
-          "stop": 80.49,
-          "riskReward": null,
+          "target": 74.18409649545751,
+          "stop": 93.75590350454249,
+          "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "risks": [
@@ -2643,7 +2639,8 @@
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 95.56 (breakout) or below 80.49 (breakdown)"
+          "a close above 93.76 JOD",
+          "price recovering above the 50-day average (89.51)"
         ]
       }
     },
@@ -2653,9 +2650,8 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
-        "no new company-specific news found over the weekend",
-        "stooq CSV not permitted this run"
+        "US session of 30 Nov not yet traded at run time; latest close 27 Nov",
+        "no new company-specific news fetched this run"
       ],
       "currency": "USD",
       "price": {
@@ -3853,17 +3849,17 @@
           "impact": "negative"
         },
         {
-          "date": "2026-11-14",
-          "headline": "US Congress widens Nvidia probe, seeking testimony from Jensen Huang and Trump officials over chip exports to China",
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials",
-          "impact": "negative"
-        },
-        {
           "date": "2026-11-20",
           "headline": "ASML US shares close -6.63% at $1,266.22 as chip stocks lead the AI sell-off (Nvidia -14%, Micron -14%, TSMC -9.5%)",
           "source": "StockTitan / TheStreet",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
+          "impact": "negative"
+        },
+        {
+          "date": "2026-11-14",
+          "headline": "US Congress widens Nvidia probe, seeking testimony from Jensen Huang and Trump officials over chip exports to China",
+          "source": "SCMP",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials",
           "impact": "negative"
         }
       ],
@@ -3902,7 +3898,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 68,
-        "thesis": "ASML rose 1.75% to $1,325.82 in Friday's half-day session but remains well below its 20-day ($1,439) and 50-day ($1,606) averages, so the model keeps REDUCE. Fundamentals (record quarter, raised guidance) are strong, yet the stock has been de-rated on AI-capex and China worries; the bounce has not yet repaired the trend.",
+        "thesis": "US markets have not yet opened today, so the latest close is still $1,325.82 from Friday's half-day session. ASML remains well below its 20-day ($1,439) and 50-day ($1,606) averages, so the model keeps REDUCE. Fundamentals (record quarter, raised guidance) are strong, but the stock has been de-rated on AI-capex and China/export-control worries.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -3930,9 +3926,8 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
-        "no new company-specific news found over the weekend",
-        "stooq CSV not permitted this run"
+        "US session of 30 Nov not yet traded at run time; latest close 27 Nov",
+        "no new fund-specific news"
       ],
       "currency": "USD",
       "price": {
@@ -5141,7 +5136,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 63,
-        "thesis": "HLAL gained 1.8% to $66.90 on 27 Nov, recovering toward its 200-day average ($69.0) but still under its 20-day and 50-day averages. The model reads this as mixed and keeps HOLD; the ETF tracks broad Sharia-screened US large caps, so it follows the tech-led market swings.",
+        "thesis": "No new US close yet today; HLAL last closed at $66.90 on 27 Nov, below its 20-, 50- and 200-day averages but rebounding, so the model keeps HOLD. It tracks Sharia-screened US large caps and follows tech-led swings; a December Fed hike is the near-term macro risk.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -5166,9 +5161,8 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
-        "no new company-specific news found over the weekend",
-        "stooq CSV not permitted this run"
+        "US session of 30 Nov not yet traded at run time; latest close 27 Nov",
+        "no new fund-specific news"
       ],
       "currency": "USD",
       "price": {
@@ -6377,7 +6371,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 63,
-        "thesis": "SPUS rose 1.6% to $54.63 in the Friday half-day session, just below its 20-day ($55.97) and 200-day ($55.71) averages and under the 50-day ($58.28). Momentum is still negative but the rebound keeps the model at HOLD; its heavy tech weighting makes it sensitive to the AI/semiconductor sell-off.",
+        "thesis": "No new US close yet today; SPUS last closed at $54.63 on 27 Nov, just under its 20-day and 200-day averages, so the model keeps HOLD. Heavy tech weighting keeps it sensitive to the AI/semiconductor sell-off and to a December Fed hike.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -6402,10 +6396,7 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US markets closed Sat/Sun; latest close is the 27 Nov half-day session from the previous run",
-        "no new company-specific news found over the weekend",
-        "stooq CSV not permitted this run",
-        "OPEC+ 29 Nov decision not yet confirmed by a fetched source"
+        "US session of 30 Nov not yet traded at run time; latest close 27 Nov"
       ],
       "currency": "USD",
       "price": {
@@ -7595,10 +7586,17 @@
       "news": [
         {
           "date": "2026-11-29",
-          "headline": "OPEC+ meets online 29 Nov to set 2027 quotas; delegates cited by Bloomberg say current quotas could be kept for January; Iraq disputes its capacity assessment",
-          "source": "Kuwait Times (AFP)",
-          "url": "https://kuwaittimes.com/article/54565/world/opec-faces-tough-talks-on-2027-output-quotas/",
-          "impact": "neutral"
+          "headline": "OPEC+ fails to agree 2027 output policy after Iraq holds up capacity assessment; targets for the subsequent period deferred to the June 2027 meeting. Rystad sees a 5m bpd oil surplus next year",
+          "source": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
+          "impact": "negative"
+        },
+        {
+          "date": "2026-11-28",
+          "headline": "Exxon down 14.46% in November through 27 Nov close ($160.18), on pace for worst month since March 2020 from a record $187.25 on 30 Oct; no company-specific cause identified",
+          "source": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/",
+          "impact": "negative"
         },
         {
           "date": "2026-11-26",
@@ -7620,13 +7618,6 @@
           "source": "Investor's Business Daily via FinancialContent",
           "url": "https://markets.financialcontent.com/stocks/quote?Symbol=XOM",
           "impact": "negative"
-        },
-        {
-          "date": "2026-11-16",
-          "headline": "ExxonMobil launches cash tender offers for up to $3.0bn of Pioneer and Exxon notes; settlement expected 24 Nov (pricing/results release 23 Nov)",
-          "source": "ExxonMobil IR",
-          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1215/exxonmobil-cash-tender-offers-to-purchase-certain",
-          "impact": "neutral"
         }
       ],
       "analysts": [
@@ -7650,6 +7641,13 @@
           "as_of": "2026-11-13",
           "source": "Blockchain.News",
           "url": "https://blockchain.news/news/20261118-price-prediction-price-xom-analysts-are-split-as-action-stays"
+        },
+        {
+          "label": "Wall Street average price target",
+          "value": "$184.18 (3 Strong Buy, 6 Buy, 17 Hold, 0 Sell)",
+          "as_of": "2026-11-28",
+          "source": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/"
         }
       ],
       "recommendation": {
@@ -7657,7 +7655,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 62,
-        "thesis": "Exxon rose 1.3% to $160.18 on 27 Nov, above its 200-day average ($155.1) but below the 20-day ($165.8) and 50-day ($167.9), so the model stays at HOLD. Q3 results and the dividend remain solid; the OPEC+ meeting on 29 Nov on 2027 output and Brent near $95 on Mideast tensions are the near-term swing factors.",
+        "thesis": "No new US close yet today; Exxon last closed at $160.18 on 27 Nov, above its 200-day average but below its 20- and 50-day averages, so the model stays at HOLD. November has been its worst month since March 2020 (-14.5%) with no company-specific cause, and OPEC+ failed to agree 2027 output policy amid forecasts of a large 2026-27 oil surplus. The Street's average target of $184 sits well above the price; a close below $156.90 would break the stop.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -7667,9 +7665,9 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "OPEC+ decision on 29 Nov",
           "Oil price swings on Mideast headlines",
           "Reported $340M legal setback (details unverified)",
+          "Oil surplus forecasts after OPEC+ deferred 2027 quotas",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
