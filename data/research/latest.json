@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T12:44:11.527Z",
+  "generated_at": "2026-12-01T12:47:01.335Z",
   "generator": "Monz Trader scheduled research (trader-skill)",
   "disclaimer": "Research summary built from cited public sources and a rules-based price model. Not financial advice.",
   "assets": [
@@ -10,17 +10,17 @@
       "market": "ASE",
       "held": true,
       "data_gaps": [
-        "no 30 Nov session row on exchange.jo at fetch time (latest 29 Nov)",
-        "no new JPMC-specific news or disclosures found this run",
-        "no named analyst coverage"
+        "no Q3-only figures or EPS found",
+        "no named analyst coverage",
+        "ASE disclosure signed by a chairman name that differs from the JPMC website; not confirmed"
       ],
       "currency": "JOD",
       "price": {
-        "value": 13.17,
-        "as_of": "2026-11-29",
-        "source": "Amman Stock Exchange company historical page (fetched 30 Nov 2026): Performance Indicators 29/11/2026 Closing Price 13.17, Last Closing 13.10, Change +0.07; daily rows 02/11-26/11 match the stored series; earlier closes from prior runs",
+        "value": 13.25,
+        "as_of": "2026-12-01",
+        "source": "Amman Stock Exchange company historical page (fetched 1 Dec 2026): Performance Indicators 01/12/2026 Closing Price 13.25, Last Closing 13.15, Change +0.10; daily rows 18/11-01/12 match the stored series (30/11 close 13.15); earlier closes from prior runs",
         "url": "https://www.exchange.jo/en/company_historical/JOPH",
-        "points": 116
+        "points": 118
       },
       "series": [
         [
@@ -486,71 +486,79 @@
         [
           "2026-11-29",
           13.17
+        ],
+        [
+          "2026-11-30",
+          13.15
+        ],
+        [
+          "2026-12-01",
+          13.25
         ]
       ],
       "technical": {
         "strategy": "trend",
         "action": "REDUCE",
-        "score": -22,
-        "confidence": 80,
+        "score": -19,
+        "confidence": 62,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 11.531554508000022,
-          "stop": 14.808445491999978,
+          "target": 11.64170116573894,
+          "stop": 14.85829883426106,
           "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 13.17,
-          "sma20": 13.347999999999999,
-          "sma50": 14.394399999999997,
+          "price": 13.25,
+          "sma20": 13.388,
+          "sma50": 14.280999999999999,
           "sma200": null,
-          "rsi14": 38.90362965508938,
-          "macd": -0.3158871440225379,
-          "macdSignal": -0.36336197552588,
-          "macdHist": 0.047474831503342085,
-          "bbUpper": 14.069886417658623,
-          "bbLower": 12.626113582341375,
-          "bbPctB": 0.37671190671703847,
-          "change20": 0.9195402298850519,
-          "change60": -17.790262172284642,
-          "volAnnualPct": 26.497955369211994,
+          "rsi14": 41.71014743699984,
+          "macd": -0.27835417828533693,
+          "macdSignal": -0.33642090029828686,
+          "macdHist": 0.058066722012949934,
+          "bbUpper": 14.018207985718332,
+          "bbLower": 12.757792014281668,
+          "bbPctB": 0.39051233630219473,
+          "change20": 3.9215686274509887,
+          "change60": -18.711656441717793,
+          "volAnnualPct": 26.304601756072625,
           "support": 12.75,
           "resistance": 16.3,
           "maxDrawdownPct": -25.438596491228072,
           "flatDaysPct": 3.3333333333333335,
-          "points": 116
+          "points": 118
         },
         "factors": {
           "trend": -85,
-          "momentum": -11.321839080459792,
+          "momentum": 0.6862745098039547,
           "meanReversion": 0,
-          "risk": -4.493866107635981,
+          "risk": -3.9138052682178746,
           "liquidity": 53.333333333333336,
           "portfolio": 30
         },
         "contributions": {
           "trend": -25.5,
-          "momentum": -2.830459770114948,
+          "momentum": 0.17156862745098866,
           "meanReversion": 0,
-          "risk": -0.6740799161453971,
+          "risk": -0.5870707902326813,
           "liquidity": 5.333333333333334,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 8.5%",
+            "price below 50-day average by 7.2%",
             "20-day average below 50-day",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change +0.9%",
-            "60-day change -17.8%",
+            "20-day change +3.9%",
+            "60-day change -18.7%",
             "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 39: neutral"
+            "RSI 42: neutral"
           ],
           "risk": [
             "annualised volatility 26%",
@@ -563,74 +571,95 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 8.5%. Also, 20-day change +0.9%. Volatility is 26% a year; recent range 12.75–16.30 JOD.",
+        "thesis": "The trend is negative: price below 50-day average by 7.2%. Volatility is 26% a year; recent range 12.75–16.30 JOD.",
         "risks": [
           "no company financials are included in this score",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 14.81 JOD",
-          "price recovering above the 50-day average (14.39)"
+          "a close above 14.86 JOD",
+          "price recovering above the 50-day average (14.28)"
         ]
       },
       "fundamentals": [
         {
-          "label": "26 Nov session",
-          "value": "Close 13.10 (Last Closing 13.25, change -0.15); high 13.35, low 13.10; 25,052 shares; P/E 13.45; Div 7.79",
-          "as_of": "2026-11-26",
+          "label": "1 Dec session",
+          "value": "Close 13.25 (Last Closing 13.15, +0.10); 27,540 shares; P/E 13.61; Div 7.70",
+          "as_of": "2026-12-01",
           "source": "Amman Stock Exchange",
-          "url": "https://www.ase.com.jo/en/company_historical/JOPH?page=0"
+          "url": "https://www.exchange.jo/en/company_historical/JOPH"
         },
         {
           "label": "Net profit 9M 2026",
-          "value": "JOD 315.1m",
+          "value": "JOD 315.1m (vs JOD 417.7m in 9M 2025)",
           "as_of": "2026-09-30",
           "source": "Petra",
           "url": "https://petra.gov.jo/en/news/phosphate-mines-company-records-net-profit-of-jd3151m-in-1st-9-months-2026-data"
         },
         {
           "label": "Sales revenue 9M 2026",
-          "value": "JOD 1.101bn vs JOD 1.020bn a year earlier",
+          "value": "JOD 1.101bn (+7.9% YoY)",
           "as_of": "2026-09-30",
           "source": "Petra",
           "url": "https://petra.gov.jo/en/news/phosphate-mines-company-records-net-profit-of-jd3151m-in-1st-9-months-2026-data"
         },
         {
-          "label": "Input costs 9M 2026 YoY",
-          "value": "Sulfur prices +165.7%, ammonia +58.4%",
-          "as_of": "2026-09-30",
-          "source": "Petra",
-          "url": "https://petra.gov.jo/en/news/phosphate-mines-company-records-net-profit-of-jd3151m-in-1st-9-months-2026-data"
-        },
-        {
-          "label": "Net profit / net sales H1 2026",
-          "value": "JOD 235.1m / JOD 717m (+19% from JOD 602m)",
-          "as_of": "2026-06-30",
-          "source": "JPMC (Petra)",
-          "url": "https://www.jpmc.com.jo/en/news/235119-mlywn-dynar-safy-arbah-alfwsfat-khlal-alnsf-alawl-mn-alam-2026"
-        },
-        {
-          "label": "Net income 9M 2025 (comparison)",
-          "value": "JOD 415.69m",
+          "label": "Net profit 9M 2025 (comparison)",
+          "value": "JOD 417.7m",
           "as_of": "2025-09-30",
-          "source": "MarketScreener (S&P Capital IQ)",
-          "url": "https://www.marketscreener.com/news/jordan-phosphate-mines-co-plc-reports-earnings-results-for-the-third-quarter-and-nine-months-ended-ce7d5edede80ff27"
+          "source": "JPMC",
+          "url": "https://www.jpmc.com.jo/en/news/alfwsfat-418-mlywn-dynar-safy-arbah-alshrkt-m-nhayt-alrb-althalth-mn-alam-alhaly-wbnsbt-zyadt-blght-31-mqarnt-bdhat-alftrt-mn-alam-almady"
+        },
+        {
+          "label": "Trailing dividend",
+          "value": "1.02 per share (7.34% yield); last ex-date 2026-04-21",
+          "as_of": "2026-10-27",
+          "source": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/ase/JOPH/"
+        },
+        {
+          "label": "Net income FY2025",
+          "value": "JOD 589.5m",
+          "as_of": "2025-12-31",
+          "source": "StockAnalysis",
+          "url": "https://stockanalysis.com/quote/ase/JOPH/"
         }
       ],
       "news": [
         {
-          "date": "2026-11-29",
-          "headline": "OPEC+ fails to agree 2027 output policy after Iraq holds up capacity assessment; targets for the subsequent period deferred to the June 2027 meeting. Rystad sees a 5m bpd oil surplus next year",
-          "source": "Reuters via TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
+          "date": "2026-11-24",
+          "headline": "JPMC and Coromandel keep Q4 phosphoric acid price at $1,700/t P2O5, unchanged from Q3; DAP prices softening as sulfur eases",
+          "source": "IFDC Fertilizer Crisis Response Bulletin #39",
+          "url": "https://ifdc.org/2026/11/24/fertilizer-crisis-response-bulletin-39/",
+          "impact": "positive"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "US retail DAP $948/t (+1% m/m); MAP tops $1,000/t for the first time since Sept 2022",
+          "source": "DTN",
+          "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/11/25/fertilizer-prices-remain-mixed-5-8",
+          "impact": "positive"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "ASE disclosure: board formed a Risk Management Committee on 15 Nov",
+          "source": "Amman Stock Exchange",
+          "url": "https://exchange.jo/en/download/disclosure/100082409",
           "impact": "neutral"
         },
         {
-          "date": "2026-11-26",
-          "headline": "Brent rises for a 3rd session above $95 on rising Mideast tensions; OPEC+ ministers meet 29 Nov on 2027 output policy",
-          "source": "Trading Economics (Brent news stream)",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/601699",
-          "impact": "negative"
+          "date": "2026-11-07",
+          "headline": "JPMC hosts the 38th Arab Fertilizer Association technical conference in Amman",
+          "source": "Petra",
+          "url": "https://petra.gov.jo/en/news/arab-fertilizer-association-conference-concludes-in-amman-calls-for-joint-research-center",
+          "impact": "neutral"
+        },
+        {
+          "date": "2026-11-29",
+          "headline": "OPEC+ defers 2027 output targets to June 2027; oil heads for ~18% monthly loss, easing energy-cost pressure",
+          "source": "Oil & Gas Journal",
+          "url": "https://ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+          "impact": "neutral"
         }
       ],
       "analysts": [],
@@ -638,25 +667,25 @@
         "action": "REDUCE",
         "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 80,
-        "thesis": "JOPH closed 13.17 JOD on 29 Nov (+0.07), still below its 20-day (13.35) and falling 50-day (14.39) averages, so the trend model keeps REDUCE. Nine-month profit is solid but down year on year on input costs, and no new company disclosures were found. OPEC+ deferring its 2027 quota decision leaves oil, and so sulfur and energy costs, driven by Mideast headlines.",
+        "confidence": 62,
+        "thesis": "JOPH closed 13.25 JOD on 1 Dec (+0.10), but it is still below its 20-day (13.39) and falling 50-day (14.28) averages, so the trend model keeps REDUCE. Nine-month profit fell about 25% year on year on sulfur and ammonia costs, though the unchanged Q4 phosphoric acid price and easing sulfur and oil prices are modest positives. A rebound above the 50-day average would be needed to turn the signal.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 11.531554508000022,
-          "stop": 14.808445491999978,
+          "target": 11.64170116573894,
+          "stop": 14.85829883426106,
           "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "Profit falling year on year on input costs",
-          "Oil rebound raising energy and sulfur costs",
+          "Profit down year on year on input costs",
+          "Softer DAP prices in India",
           "no company financials are included in this score",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 14.81 JOD",
-          "price recovering above the 50-day average (14.39)"
+          "a close above 14.86 JOD",
+          "price recovering above the 50-day average (14.28)"
         ]
       }
     },
@@ -666,18 +695,17 @@
       "market": "ASE",
       "held": true,
       "data_gaps": [
-        "no 30 Nov session row on exchange.jo at fetch time",
-        "very thin OTC trade",
-        "Q3 2026 results not found",
-        "no named analyst coverage"
+        "Q3/9M 2026 results not found",
+        "no named analyst coverage",
+        "status of Riyadh/Dammam flights not confirmed"
       ],
       "currency": "JOD",
       "price": {
         "value": 0.52,
-        "as_of": "2026-11-29",
-        "source": "Amman Stock Exchange company historical page (OTC, fetched 30 Nov 2026): Performance Indicators 29/11/2026 Closing Price 0.52, Last Closing 0.52, Change 0.00 (6,407 shares); rows 18/11-29/11 match the stored series; earlier closes from prior runs",
+        "as_of": "2026-12-01",
+        "source": "Amman Stock Exchange company historical page (OTC, fetched 1 Dec 2026): Performance Indicators 01/12/2026 Closing Price 0.52, Last Closing 0.52, Change 0.00 (3,294 shares); rows 18/11-01/12 match the stored series; earlier closes from prior runs",
         "url": "https://www.exchange.jo/en/company_historical/RJAL",
-        "points": 134
+        "points": 137
       },
       "series": [
         [
@@ -1197,6 +1225,10 @@
           0.52
         ],
         [
+          "2026-11-22",
+          0.52
+        ],
+        [
           "2026-11-23",
           0.52
         ],
@@ -1215,6 +1247,14 @@
         [
           "2026-11-29",
           0.52
+        ],
+        [
+          "2026-11-30",
+          0.52
+        ],
+        [
+          "2026-12-01",
+          0.52
         ]
       ],
       "technical": {
@@ -1232,38 +1272,38 @@
         },
         "indicators": {
           "price": 0.52,
-          "sma20": 0.5249999999999999,
-          "sma50": 0.529,
+          "sma20": 0.5234999999999997,
+          "sma50": 0.5287999999999999,
           "sma200": null,
           "rsi14": 36.39635629225964,
-          "macd": -0.0025495666848301957,
-          "macdSignal": -0.0019998303737633243,
-          "macdHist": -0.0005497363110668714,
-          "bbUpper": 0.5352597835208515,
-          "bbLower": 0.5147402164791484,
-          "bbPctB": 0.2563301413797814,
+          "macd": -0.002373766860442772,
+          "macdSignal": -0.002211659514877322,
+          "macdHist": -0.00016210734556544983,
+          "bbUpper": 0.5332872096985917,
+          "bbLower": 0.5137127903014078,
+          "bbPctB": 0.3211952074295889,
           "change20": -1.8867924528301883,
           "change60": 1.9607843137254832,
-          "volAnnualPct": 23.028581738659867,
+          "volAnnualPct": 22.83592045569911,
           "support": 0.51,
           "resistance": 0.57,
           "maxDrawdownPct": -8.771929824561397,
           "flatDaysPct": 75,
-          "points": 134
+          "points": 137
         },
         "factors": {
-          "trend": -27.853870158145718,
+          "trend": -29.069019774660752,
           "momentum": -18.625601183869787,
           "meanReversion": 0,
-          "risk": 5.9142547840204,
+          "risk": 6.492238632902669,
           "liquidity": -90,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -8.356161047443715,
+          "trend": -8.720705932398225,
           "momentum": -4.656400295967447,
           "meanReversion": 0,
-          "risk": 0.88713821760306,
+          "risk": 0.9738357949354004,
           "liquidity": -9,
           "portfolio": 1.5
         },
@@ -1271,7 +1311,7 @@
           "trend": [
             "price below 50-day average by 1.7%",
             "20-day average below 50-day",
-            "50-day average rising"
+            "50-day average falling"
           ],
           "momentum": [
             "20-day change -1.9%",
@@ -1305,61 +1345,47 @@
       },
       "fundamentals": [
         {
-          "label": "26 Nov session",
-          "value": "Close 0.52 (unchanged); high 0.52, low 0.50; 2,715 shares in 9 trades; P/E 18.19",
-          "as_of": "2026-11-26",
+          "label": "1 Dec session (OTC)",
+          "value": "Close 0.52 (unchanged); 3,294 shares; P/E 18.19",
+          "as_of": "2026-12-01",
           "source": "Amman Stock Exchange",
-          "url": "https://exchange.jo/en/company_historical/RJAL?page=1"
+          "url": "https://www.exchange.jo/en/company_historical/RJAL"
         },
         {
           "label": "Net profit H1 2026",
-          "value": "JOD 1.4m vs JOD 12.7m in H1 2025",
+          "value": "JOD 1.4m vs JOD 12.7m in H1 2025; revenue +23%, fuel costs +JOD 33m",
           "as_of": "2026-06-30",
           "source": "Jordan News",
-          "url": "https://www.jordannews.jo/Section-113/All/Royal-Jordanian-Reports-a-Net-Profit-of-JOD-1-4-million-in-the-First-Half-of-2026-Despite-Ongoing-Regional-Challenges-53679"
+          "url": "https://www.jordannews.jo/Section-29/Analysis/How-Did-Royal-Jordanian-Profit-in-Times-of-Crisis-54408"
         },
         {
-          "label": "H1 2026 revenue and costs",
-          "value": "Revenue +JOD 86m (+23%); operating costs +JOD 69.5m; fuel +JOD 33m (+37%)",
-          "as_of": "2026-06-30",
-          "source": "Jordan News",
-          "url": "https://www.jordannews.jo/Section-113/All/Royal-Jordanian-Reports-a-Net-Profit-of-JOD-1-4-million-in-the-First-Half-of-2026-Despite-Ongoing-Regional-Challenges-53679"
-        },
-        {
-          "label": "FY2025 net profit / revenue",
-          "value": "JOD 21.5m (incl. non-recurring gains) / JOD 829m",
-          "as_of": "2025-12-31",
-          "source": "Petra",
-          "url": "https://petra.gov.jo/en/news/rj-posts-jd215m-net-profit"
+          "label": "Net profit 9M 2025 (comparison)",
+          "value": "JOD 32m incl. JOD 9.6m one-off; revenue JOD 629m",
+          "as_of": "2025-09-30",
+          "source": "Ammon News",
+          "url": "https://www.ammonnews.net/article/957773"
         }
       ],
       "news": [
         {
-          "date": "2026-11-29",
-          "headline": "OPEC+ fails to agree 2027 output policy after Iraq holds up capacity assessment; targets for the subsequent period deferred to the June 2027 meeting. Rystad sees a 5m bpd oil surplus next year",
-          "source": "Reuters via TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-11-26",
-          "headline": "Brent rises for a 3rd session above $95 on rising Mideast tensions; OPEC+ ministers meet 29 Nov on 2027 output policy",
-          "source": "Trading Economics (Brent news stream)",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/601699",
+          "date": "2026-11-16",
+          "headline": "Jordan tourism income 9M 2026 $6.35bn (+4.9%); Arab visitors up, European and US visitors down sharply; British Airways resumes Amman flights",
+          "source": "Skift",
+          "url": "https://skift.com/2026/11/16/in-jordan-arab-travelers-fill-amman-while-petra-waits-for-the-west/",
           "impact": "negative"
         },
         {
           "date": "2026-11-17",
-          "headline": "Royal Jordanian Moves Belgrade Service Launch to 4Q27 (6 months later than planned)",
-          "source": "AeroRoutes",
-          "url": "https://www.aeroroutes.com/eng/261117-rj4q27beg",
-          "impact": "negative"
+          "headline": "Royal Jordanian and tourism partners explore joint 'Discover Jordan' campaigns",
+          "source": "Travel PR News",
+          "url": "https://travelprnews.com/article/royal-jordanian-and-tourism-partners-explore-joint-campaigns-to-bring-more-visitors-to-jordan/",
+          "impact": "neutral"
         },
         {
-          "date": "2026-11-06",
-          "headline": "Royal Jordanian to commence Amman-Beijing service in Jan-2027",
-          "source": "CAPA",
-          "url": "https://centreforaviation.com/news/royal-jordanian-to-commence-amman-beijing-service-in-jan-2027-1378881",
+          "date": "2026-11-17",
+          "headline": "RJ operates one-off A320neo Amman-Manchester charter on 21-22 Nov",
+          "source": "AeroRoutes",
+          "url": "https://www.aeroroutes.com/eng/261117-rjnov26man",
           "impact": "neutral"
         }
       ],
@@ -1369,7 +1395,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 67,
-        "thesis": "RJAL was unchanged at 0.52 JOD on 29 Nov in thin OTC trade (6,407 shares), just under its 50-day average with weak momentum, so the model keeps REDUCE. Q3 results are still not published and the Belgrade launch slipped to late 2027; OPEC+ failing to agree 2027 policy amid forecasts of an oil surplus is a mild positive for fuel costs.",
+        "thesis": "RJAL has closed at 0.52 JOD every session since mid-November on very thin OTC volume, just below its falling 50-day average, so the trend model keeps REDUCE. H1 profit collapsed on fuel and financing costs, and Western tourist demand to Jordan remains weak. Price signals are weak given the illiquidity.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1379,9 +1405,8 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "Regional airspace disruptions and route suspensions",
-          "Fuel cost rebound with Brent above $95",
-          "Very thin trading",
+          "Very thin OTC trading; hard to exit",
+          "Regional airspace and security disruptions (Saudi routes affected since October)",
           "thin trading: the shown price may not be achievable for larger orders",
           "no company financials are included in this score",
           "signals use past prices only; they do not predict the future"
@@ -1398,8 +1423,8 @@
       "market": "GOLD",
       "held": true,
       "data_gaps": [
-        "CoinGecko API not used; 29 Nov close from Coinranking (30 Nov row in progress)",
-        "weekend PAXG trade is thinner than spot gold"
+        "PAXG daily closes for 30 Nov and 1 Dec could not be fetched this run (CoinGecko/Coinranking fetch blocked); price is the 29 Nov close",
+        "November WGC ETF flow data not yet published"
       ],
       "currency": "JOD",
       "price": {
@@ -1407,7 +1432,7 @@
         "as_of": "2026-11-29",
         "source": "Coinranking PAXG historical data (fetched 30 Nov 2026): 29 Nov close $3,683.88 (30 Nov row in progress), converted to JOD/g 24K at 0.709/31.1034768; earlier closes from prior runs (CoinGlass/Coinranking)",
         "url": "https://coinranking.com/coin/YRTkUcMi+paxgold-paxg/historical-data",
-        "points": 261
+        "points": 260
       },
       "series": [
         [
@@ -2469,10 +2494,10 @@
           "sma20": 84.80250000000001,
           "sma50": 89.51140000000001,
           "sma200": 95.56645,
-          "rsi14": 43.49474672871322,
-          "macd": -2.2629840274050963,
-          "macdSignal": -2.5029384801371957,
-          "macdHist": 0.23995445273209937,
+          "rsi14": 43.494746653176875,
+          "macd": -2.2629840342822547,
+          "macdSignal": -2.5029384902506777,
+          "macdHist": 0.23995445596842302,
           "bbUpper": 92.09559659162258,
           "bbLower": 77.50940340837744,
           "bbPctB": 0.44292547825595174,
@@ -2483,12 +2508,12 @@
           "resistance": 95.56,
           "maxDrawdownPct": -32.053013675502285,
           "flatDaysPct": 3.3333333333333335,
-          "points": 261
+          "points": 260
         },
         "factors": {
           "trend": -98.07474727732728,
           "momentum": -48.12796208530807,
-          "meanReversion": 19.687604482859854,
+          "meanReversion": 19.687604671700708,
           "risk": -0.74124884810157,
           "liquidity": 30,
           "portfolio": 30
@@ -2496,7 +2521,7 @@
         "contributions": {
           "trend": -19.614949455465457,
           "momentum": -7.21919431279621,
-          "meanReversion": 6.890661569000949,
+          "meanReversion": 6.890661635095248,
           "risk": -0.1111873272152355,
           "liquidity": 3,
           "portfolio": 1.5
@@ -2538,93 +2563,71 @@
       },
       "fundamentals": [
         {
-          "label": "Spot gold (XAU/USD)",
-          "value": "About $3,675.25, up roughly 3% on the day; resistance $3,700, support $3,600",
-          "as_of": "2026-11-27",
-          "source": "Mitrade AU",
-          "url": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-nears-3700"
+          "label": "Spot gold",
+          "value": "$3,664.60/oz (+1.04% d/d, -7.16% m/m, -12.88% y/y)",
+          "as_of": "2026-12-01",
+          "source": "Trading Economics",
+          "url": "https://tradingeconomics.com/commodity/gold?refid=refid"
         },
         {
-          "label": "Fed December hike odds",
-          "value": "Futures priced >95% probability of a 25bp hike at the Dec 8-9 FOMC (before 25 Nov PCE release)",
-          "as_of": "2026-11-25",
-          "source": "Kitco News",
-          "url": "https://www.kitco.com/news/article/2026-11-25/gold-silver-reverse-early-losses-wall-street-rebounds-ahead-thanksgiving"
+          "label": "December FOMC 25bp hike odds",
+          "value": "about 92-95% (CME FedWatch as cited)",
+          "as_of": "2026-12-01",
+          "source": "Trading Economics",
+          "url": "https://tradingeconomics.com/commodity/gold?refid=refid"
         },
         {
-          "label": "US October PCE inflation",
-          "value": "Headline 3.8% y/y (from 3.7%); core 3.3% y/y; both +0.3% m/m",
-          "as_of": "2026-11-25",
-          "source": "Kitco News",
-          "url": "https://www.kitco.com/news/article/2026-11-25/gold-silver-reverse-early-losses-wall-street-rebounds-ahead-thanksgiving"
-        },
-        {
-          "label": "US Dollar Index (DXY)",
-          "value": "Around 103.70, softening as Treasury yields declined",
-          "as_of": "2026-11-26",
-          "source": "TraderFactor",
-          "url": "https://traderfactor.com/gold-holds-rebound-as-thanksgiving-thins-trading/"
-        },
-        {
-          "label": "Global gold ETF flows (October 2026)",
-          "value": "+US$2.7bn net, 4th straight monthly inflow; holdings +19t to record 4,275t; North America -US$512mn",
-          "as_of": "2026-11-05",
+          "label": "Gold ETF flows October",
+          "value": "+US$2.7bn / +19t globally; North America -$512mn",
+          "as_of": "2026-10-31",
           "source": "World Gold Council",
           "url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11"
         }
       ],
       "news": [
         {
-          "date": "2026-11-30",
-          "headline": "Gold futures open at $3,684.10 (+2.6% vs Friday open), first weekly gain since 11 Nov; hotter core PCE (3.3%) seen cementing a December Fed hike. 1-month -8.7%, 1-year -12.3%",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html",
-          "impact": "neutral"
-        },
-        {
-          "date": "2026-11-27",
-          "headline": "Gold nears $3,700 (about $3,675, +~3%) as AI fears ease and holiday lull curbs forced selling",
-          "source": "Mitrade AU",
-          "url": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-nears-3700",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-11-26",
-          "headline": "Gold holds rebound near $3,581 as Thanksgiving thins trading; DXY ~103.70 softer on lower yields; Q3 GDP revised to 4.3%",
-          "source": "TraderFactor",
-          "url": "https://traderfactor.com/gold-holds-rebound-as-thanksgiving-thins-trading/",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "Gold, silver reverse early losses (low $3,426.40) to ~$3,576 as Wall Street rebounds; October core PCE 3.3% y/y; >95% odds of December hike",
-          "source": "Kitco News",
-          "url": "https://www.kitco.com/news/article/2026-11-25/gold-silver-reverse-early-losses-wall-street-rebounds-ahead-thanksgiving",
-          "impact": "neutral"
+          "date": "2026-11-19",
+          "headline": "Gold falls below $3,650 to a 14-month low as FOMC minutes signal further tightening; ~90% odds of a December hike",
+          "source": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-11-19/gold-falls-below-3650-silver-tumbles-fed-rate-concerns-pressure-metals",
+          "impact": "negative"
         },
         {
           "date": "2026-11-19",
-          "headline": "Gold could fall another 5% to $3,500 as Fed tightening fears grow - Razaqzada",
-          "source": "Kitco News",
-          "url": "https://kitco.com/news/article/2026-11-19/gold-prices-could-fall-another-5-3500-fed-tightening-fears-grow-razaqzada",
+          "headline": "GLD and IAU see 30-day outflows of $1.37bn and $279mn; central banks bought 321t in Q3",
+          "source": "TradingNews",
+          "url": "https://www.tradingnews.com/news/gold-breaks-to-3683-as-fed-hike-bets-bite-central-banks-321-tons-back-3890-usd-rebound",
+          "impact": "neutral"
+        },
+        {
+          "date": "2026-11-13",
+          "headline": "US 10-year real yield climbs to 2.86% as October CPI runs hot",
+          "source": "FXEmpire",
+          "url": "https://www.fxempire.com/forecasts/article/golds-3850-weekly-support-matters-as-real-yields-climb-to-2-86-1644571",
+          "impact": "negative"
+        },
+        {
+          "date": "2026-11-12",
+          "headline": "Gold drops 3% to over one-year low; dollar near 19-month high",
+          "source": "Nation Thailand",
+          "url": "https://www.nationthailand.com/business/trading-investment/40073439",
+          "impact": "negative"
+        },
+        {
+          "date": "2026-11-06",
+          "headline": "Gold falls as US payrolls surge by 165,000, strengthening the December Fed hike case",
+          "source": "Kitco",
+          "url": "https://www.kitco.com/news/article/2026-11-06/gold-falls-us-payrolls-surge-165000-strengthening-december-fed-hike-case",
           "impact": "negative"
         }
       ],
-      "analysts": [
-        {
-          "label": "Fawad Razaqzada (FOREX.com) target",
-          "value": "Gold could fall another 5% to $3,500/oz (from $3,686.70); needs move above $4,140 for bulls to return",
-          "as_of": "2026-11-19",
-          "source": "Kitco News",
-          "url": "https://kitco.com/news/article/2026-11-19/gold-prices-could-fall-another-5-3500-fed-tightening-fears-grow-razaqzada"
-        }
-      ],
+      "analysts": [],
       "recommendation": {
         "action": "REDUCE",
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 66,
-        "thesis": "Gold (PAXG) closed 29 Nov at $3,683.88 (about 83.97 JOD/g) and is posting its first weekly gain since 11 Nov, but it is still below its 20-, 50- and 200-day averages and down about 11% over 20 days, so the balanced model slips from HOLD to REDUCE. A hotter core PCE (3.3%) has markets expecting a December Fed hike, the main headwind; a close above 93.76 JOD/g would invalidate the bearish read.",
+        "thesis": "Gold in JOD per gram is below its 50-day and 200-day averages after a roughly 7% drop in November, so the model keeps REDUCE. Markets price a near-certain Fed rate hike on 8-9 December, a strong dollar and high real yields, with US ETF outflows; central-bank buying is the main support. The FOMC decision and Friday's payrolls are the next catalysts.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -2634,8 +2637,8 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "A December Fed hike and further hikes in 2027",
-          "A close below the 80.49 stop",
+          "Further Fed tightening and a stronger dollar",
+          "Sharp rebound if the Fed sounds less hawkish",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
@@ -2650,8 +2653,7 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US session of 30 Nov not yet traded at run time; latest close 27 Nov",
-        "no new company-specific news fetched this run"
+        "30 Nov close not available at fetch time; latest close 27 Nov"
       ],
       "currency": "USD",
       "price": {
@@ -3791,106 +3793,71 @@
       },
       "fundamentals": [
         {
-          "label": "TTM revenue / net income / EPS",
-          "value": "$44.98B / $15.36B / $38.54",
-          "as_of": "2026-11-13",
+          "label": "Net sales Q3 2026",
+          "value": "EUR 11.662bn; gross margin 57.5%",
+          "as_of": "2026-09-30",
+          "source": "ASML press release",
+          "url": "https://seekingalpha.com/pr/20684919"
+        },
+        {
+          "label": "Net income / EPS Q3 2026",
+          "value": "EUR 4.960bn / basic EPS EUR 12.95",
+          "as_of": "2026-09-30",
+          "source": "ASML press release",
+          "url": "https://seekingalpha.com/pr/20684919"
+        },
+        {
+          "label": "Guidance",
+          "value": "Q4 sales EUR 14.2-15.2bn; FY2026 EUR 44-45bn",
+          "as_of": "2026-10-14",
+          "source": "ASML press release",
+          "url": "https://seekingalpha.com/pr/20684919"
+        },
+        {
+          "label": "P/E",
+          "value": "33.95 trailing, 19.81 forward; dividend yield 0.61%",
+          "as_of": "2026-11-25",
           "source": "StockAnalysis",
-          "url": "https://stockanalysis.com/stocks/asml"
-        },
-        {
-          "label": "Forward P/E",
-          "value": "23.6x (industry 18.1x, 5-year median 31.3x); Zacks Rank #3 Hold",
-          "as_of": "2026-11-09",
-          "source": "Zacks",
-          "url": "https://zacks.com/stock/news/3026536/asml-falls-20-in-the-past-month-as-ai-growth-meets-execution-risk"
-        },
-        {
-          "label": "Dividend",
-          "value": "$7.91 (0.53%)",
-          "as_of": "2026-11-13",
-          "source": "StockAnalysis",
-          "url": "https://stockanalysis.com/stocks/asml"
-        },
-        {
-          "label": "Q3 2026 EPS / revenue (reported)",
-          "value": "$14.71 / $13.27B; quarterly dividend $2.1077",
-          "as_of": "2026-09-27",
-          "source": "The Stock Observer",
-          "url": "https://www.thestockobserver.com/2026/11/16/asml-nasdaqasml-shares-down-6-time-to-sell.html"
-        },
-        {
-          "label": "P/E / beta / market cap",
-          "value": "34.60 / 1.80 / $541.6B",
-          "as_of": "2026-11-16",
-          "source": "The Stock Observer",
-          "url": "https://www.thestockobserver.com/2026/11/16/asml-nasdaqasml-shares-down-6-time-to-sell.html"
+          "url": "https://stockanalysis.com/stocks/asml/"
         }
       ],
       "news": [
         {
-          "date": "2026-11-25",
-          "headline": "ASML closes $1,303.08 (-2.47%) as chips extend losses; SOX -0.65%, Nvidia nearly -4%, Micron -4.53%",
-          "source": "FinancialContent / TradingKey",
-          "url": "https://markets.financialcontent.com/wss/quote?Symbol=NQ%3AASML",
+          "date": "2026-11-30",
+          "headline": "Analysts: ASML revenue could fall 10% if the US MATCH Act passes; Dutch government calls the bill unacceptable",
+          "source": "NL Times",
+          "url": "https://nltimes.nl/2026/11/30/analysts-asml-revenue-fall-10-percent-due-us-match-act",
           "impact": "negative"
         },
         {
           "date": "2026-11-25",
-          "headline": "S&P 500 -0.25% to 7,182.78, Nasdaq -0.62% to 23,585.80, Dow +0.33% to 50,182.95; October core PCE 3.3% y/y (headline 3.8%), Q3 GDP revised up to 4.3%; Nvidia closes down nearly 4% after S&P puts its AA rating on CreditWatch Negative",
-          "source": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey",
+          "headline": "ASML falls 2.5% to $1,303.08 as Dutch lawmakers oppose US chip export curbs",
+          "source": "StockAnalysis (Invezz/Reuters headlines)",
+          "url": "https://stockanalysis.com/stocks/asml/",
           "impact": "negative"
         },
         {
-          "date": "2026-11-25",
-          "headline": "Motley Fool: 'The Nvidia Scandal Set Off a Chip Crackdown in Congress. Which Stocks Are Most at Risk?' (export-control risk overhang for chip names)",
-          "source": "The Motley Fool via FinancialContent",
-          "url": "https://markets.financialcontent.com/wss/quote?Symbol=NQ%3AASML",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-20",
-          "headline": "ASML US shares close -6.63% at $1,266.22 as chip stocks lead the AI sell-off (Nvidia -14%, Micron -14%, TSMC -9.5%)",
-          "source": "StockTitan / TheStreet",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-14",
-          "headline": "US Congress widens Nvidia probe, seeking testimony from Jensen Huang and Trump officials over chip exports to China",
-          "source": "SCMP",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3374412/us-congress-widens-nvidia-probe-seeking-testimony-jensen-huang-and-trump-officials",
+          "date": "2026-12-01",
+          "headline": "S&P tech sector falls 9.7% in November on AI-spending doubts",
+          "source": "HNGN",
+          "url": "https://www.hngn.com/articles/274006/20261201/stocks-post-worst-month-since-march-despite-late-tech-rally.htm",
           "impact": "negative"
         }
       ],
       "analysts": [
         {
-          "label": "Consensus (MarketBeat data)",
-          "value": "Moderate Buy; consensus target $2,204.71",
-          "as_of": "2026-11-16",
-          "source": "The Stock Observer",
-          "url": "https://www.thestockobserver.com/2026/11/16/asml-nasdaqasml-shares-down-6-time-to-sell.html"
+          "label": "Consensus",
+          "value": "Strong Buy (41 analysts), average target $2,113.69",
+          "as_of": "2026-11-25",
+          "source": "StockAnalysis",
+          "url": "https://stockanalysis.com/stocks/asml/"
         },
         {
-          "label": "TradingKey analyst summary",
-          "value": "Buy; average target $2,203.99 (high $2,858, low $1,450)",
-          "as_of": "2026-11-11",
-          "source": "TradingKey",
-          "url": "https://www.tradingkey.com/news/market-movers/262300989-market-movers-asml-20261111"
-        },
-        {
-          "label": "StockAnalysis consensus",
-          "value": "Strong Buy; average target $2,105.45 (41 analysts)",
-          "as_of": "2026-11-20",
-          "source": "Blockchain.News",
-          "url": "https://blockchain.news/news/20261120-price-prediction-asml-guidance-improves-but-the-chart-still"
-        },
-        {
-          "label": "Recent target changes",
-          "value": "Citi $2,300 (from $2,200); HSBC $2,261 (from $2,177); Jefferies $1,590 (from $1,650); JPMorgan $2,350 (from $2,400, Overweight)",
-          "as_of": "2026-11-20",
-          "source": "Blockchain.News",
-          "url": "https://blockchain.news/news/20261120-price-prediction-asml-guidance-improves-but-the-chart-still"
+          "label": "Target changes",
+          "value": "Citi 2,300 (from 2,200); HSBC 2,261 (from 2,177); JPMorgan 2,350 (from 2,400); Jefferies 1,590 (from 1,650)",
+          "as_of": "2026-11-30",
+          "source": "Blockchain.News citing GMT Eight",
+          "url": "https://blockchain.news/news/20261130-price-prediction-price-asml-ai-driven-outlook-lifts-guidance-but"
         }
       ],
       "recommendation": {
@@ -3898,7 +3865,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 68,
-        "thesis": "US markets have not yet opened today, so the latest close is still $1,325.82 from Friday's half-day session. ASML remains well below its 20-day ($1,439) and 50-day ($1,606) averages, so the model keeps REDUCE. Fundamentals (record quarter, raised guidance) are strong, but the stock has been de-rated on AI-capex and China/export-control worries.",
+        "thesis": "ASML is 17% below its falling 50-day average and under its 200-day, so the model keeps REDUCE. Fundamentals and guidance remain strong and analysts are positive, but the proposed US MATCH Act threatens China sales (about 20% of revenue) and tech stocks sold off in November.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -3908,9 +3875,8 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "US export-control changes",
-          "AI capex sentiment swings",
-          "Fed hikes",
+          "US MATCH Act export restrictions",
+          "AI capex sentiment",
           "high volatility (54% a year): position size accordingly",
           "signals use past prices only; they do not predict the future"
         ],
@@ -3926,8 +3892,8 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US session of 30 Nov not yet traded at run time; latest close 27 Nov",
-        "no new fund-specific news"
+        "30 Nov close not available at fetch time; latest close 27 Nov",
+        "current holdings count not verified"
       ],
       "currency": "USD",
       "price": {
@@ -5065,68 +5031,40 @@
       },
       "fundamentals": [
         {
-          "label": "Expense ratio",
-          "value": "0.50%",
-          "as_of": "2026-08-05",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/wahed-invest/wahed-ftse-usa-shariah-etf"
+          "label": "Expense ratio / index",
+          "value": "0.50%; FTSE Shariah USA Index",
+          "as_of": "2026-12-01",
+          "source": "Wahed",
+          "url": "https://wahed.com/hlal"
         },
         {
-          "label": "Index / holdings",
-          "value": "FTSE Shariah USA Index; ~200 holdings",
-          "as_of": "2026-11-13",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/wahed-invest/wahed-ftse-usa-shariah-etf"
+          "label": "Sharia screening",
+          "value": "Yasaar Limited",
+          "as_of": "2026-12-01",
+          "source": "Wahed",
+          "url": "https://wahed.com/hlal"
         },
         {
-          "label": "Shariah screening",
-          "value": "Yasaar Limited screens index constituents; Shariyah Review Bureau certification",
-          "as_of": "2026-11-13",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/wahed-invest/wahed-ftse-usa-shariah-etf"
+          "label": "AUM",
+          "value": "$898.99M",
+          "as_of": "2026-11-23",
+          "source": "ETF Central",
+          "url": "https://www.etfcentral.com/compare-etfs/SPUS-vs-HLAL"
         },
         {
-          "label": "AUM / holdings / expense ratio",
-          "value": "$888.31M / 201 / 0.50%",
-          "as_of": "2026-11-20",
-          "source": "StockAnalysis",
-          "url": "https://stockanalysis.com/etf/hlal"
+          "label": "Holdings",
+          "value": "203",
+          "as_of": "2026-07-17",
+          "source": "P&I ETF data",
+          "url": "https://etf.pionline.com/fund/HLAL"
         }
       ],
       "news": [
         {
-          "date": "2026-11-25",
-          "headline": "S&P 500 -0.25% to 7,182.78, Nasdaq -0.62% to 23,585.80, Dow +0.33% to 50,182.95; October core PCE 3.3% y/y (headline 3.8%), Q3 GDP revised up to 4.3%; Nvidia closes down nearly 4% after S&P puts its AA rating on CreditWatch Negative",
-          "source": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "Core PCE 3.3% vs 3.2% forecast; markets price ~98% odds of a 25bp December Fed hike; administration announces new tariffs (up to 20%) on China, EU and 12 other partners, possibly from Jan 2027",
-          "source": "Alain Guillot (market recap)",
-          "url": "https://www.alainguillot.com/stock-market-recap-november-25-2026/",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-24",
-          "headline": "Equity markets recover; Nvidia board unanimously reinstates Jensen Huang as CEO; ~95% odds of a December 25bp Fed hike",
-          "source": "Trading Economics (news stream)",
-          "url": "https://tradingeconomics.com/commodity/gold/news/601952",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-11-20",
-          "headline": "AI sell-off deepens: SPY -3.64% and QQQ -5.67% at the close, SPY and DIA now in a correction; Nvidia -14%, AMD -13%; Fed Governor Cook warns waiting on hikes risks falling behind the curve",
-          "source": "StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-19",
-          "headline": "Sharp sell-off: Dow -2.19%, S&P 500 about -2.0%, Nasdaq -2.25%; Anthropic IPO draws money from other AI stocks, AMD falls on a short report",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
+          "date": "2026-12-01",
+          "headline": "S&P 500 posts third straight monthly loss (-3.1% in November); tech -9.7%; Fed hike near-certain on 8-9 Dec",
+          "source": "HNGN",
+          "url": "https://www.hngn.com/articles/274006/20261201/stocks-post-worst-month-since-march-despite-late-tech-rally.htm",
           "impact": "negative"
         }
       ],
@@ -5136,7 +5074,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 63,
-        "thesis": "No new US close yet today; HLAL last closed at $66.90 on 27 Nov, below its 20-, 50- and 200-day averages but rebounding, so the model keeps HOLD. It tracks Sharia-screened US large caps and follows tech-led swings; a December Fed hike is the near-term macro risk.",
+        "thesis": "HLAL is below its falling 50-day and 200-day averages, but the balanced model's score is only mildly negative, so it says HOLD. The fund is tech-heavy, and November's tech sell-off and the expected Fed hike weigh on it.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -5146,8 +5084,8 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "Concentration in mega-cap tech",
-          "Fed hikes and new tariffs",
+          "Concentration in large US tech",
+          "Fed tightening",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
@@ -5161,8 +5099,8 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US session of 30 Nov not yet traded at run time; latest close 27 Nov",
-        "no new fund-specific news"
+        "30 Nov close not available at fetch time; latest close 27 Nov",
+        "holdings count and Sharia advisor not verified"
       ],
       "currency": "USD",
       "price": {
@@ -6300,68 +6238,33 @@
       },
       "fundamentals": [
         {
-          "label": "Expense ratio",
-          "value": "0.45%",
-          "as_of": "2026-11-13",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/spfunds/sp-funds-s-and-p-500-shariah-industry-exclusions-etf"
+          "label": "Expense ratio / index",
+          "value": "0.45%; S&P 500 Sharia Industry Exclusions",
+          "as_of": "2026-11-20",
+          "source": "P&I ETF data",
+          "url": "https://etf.pionline.com/fund/SPUS"
         },
         {
-          "label": "Net assets",
-          "value": "$3.37B",
-          "as_of": "2026-11-13",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/spfunds/sp-funds-s-and-p-500-shariah-industry-exclusions-etf"
+          "label": "Screening standard",
+          "value": "AAOIFI",
+          "as_of": "2026-11-20",
+          "source": "P&I ETF data",
+          "url": "https://etf.pionline.com/fund/SPUS"
         },
         {
-          "label": "Index / holdings",
-          "value": "S&P 500 Shariah Industry Exclusions Index; roughly 200 companies",
-          "as_of": "2026-11-13",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/spfunds/sp-funds-s-and-p-500-shariah-industry-exclusions-etf"
-        },
-        {
-          "label": "Sharia screening",
-          "value": "Raqaba LLC as Sharia advisor (AAOIFI); <5% impure revenue, interest-bearing debt within 30-33% of market cap",
-          "as_of": "2026-11-13",
-          "source": "HalalWallet",
-          "url": "https://www.halalwallet.us/providers/spfunds/sp-funds-s-and-p-500-shariah-industry-exclusions-etf"
+          "label": "AUM",
+          "value": "$3.25B",
+          "as_of": "2026-11-23",
+          "source": "ETF Central",
+          "url": "https://www.etfcentral.com/compare-etfs/SPUS-vs-HLAL"
         }
       ],
       "news": [
         {
-          "date": "2026-11-25",
-          "headline": "S&P 500 -0.25% to 7,182.78, Nasdaq -0.62% to 23,585.80, Dow +0.33% to 50,182.95; October core PCE 3.3% y/y (headline 3.8%), Q3 GDP revised up to 4.3%; Nvidia closes down nearly 4% after S&P puts its AA rating on CreditWatch Negative",
-          "source": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-25",
-          "headline": "Core PCE 3.3% vs 3.2% forecast; markets price ~98% odds of a 25bp December Fed hike; administration announces new tariffs (up to 20%) on China, EU and 12 other partners, possibly from Jan 2027",
-          "source": "Alain Guillot (market recap)",
-          "url": "https://www.alainguillot.com/stock-market-recap-november-25-2026/",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-24",
-          "headline": "Equity markets recover; Nvidia board unanimously reinstates Jensen Huang as CEO; ~95% odds of a December 25bp Fed hike",
-          "source": "Trading Economics (news stream)",
-          "url": "https://tradingeconomics.com/commodity/gold/news/601952",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-11-20",
-          "headline": "AI sell-off deepens: SPY -3.64% and QQQ -5.67% at the close, SPY and DIA now in a correction; Nvidia -14%, AMD -13%; Fed Governor Cook warns waiting on hikes risks falling behind the curve",
-          "source": "StockTitan",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-          "impact": "negative"
-        },
-        {
-          "date": "2026-11-19",
-          "headline": "Sharp sell-off: Dow -2.19%, S&P 500 about -2.0%, Nasdaq -2.25%; Anthropic IPO draws money from other AI stocks, AMD falls on a short report",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
+          "date": "2026-12-01",
+          "headline": "S&P 500 posts third straight monthly loss (-3.1% in November); tech -9.7%; Fed hike near-certain on 8-9 Dec",
+          "source": "HNGN",
+          "url": "https://www.hngn.com/articles/274006/20261201/stocks-post-worst-month-since-march-despite-late-tech-rally.htm",
           "impact": "negative"
         }
       ],
@@ -6371,7 +6274,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 63,
-        "thesis": "No new US close yet today; SPUS last closed at $54.63 on 27 Nov, just under its 20-day and 200-day averages, so the model keeps HOLD. Heavy tech weighting keeps it sensitive to the AI/semiconductor sell-off and to a December Fed hike.",
+        "thesis": "SPUS is below its falling 50-day and 200-day averages, but the balanced model's score is only mildly negative, so it says HOLD. Like HLAL it is tech-heavy, so the November tech sell-off and the expected Fed hike are the main headwinds.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -6381,8 +6284,8 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "Concentration in mega-cap tech",
-          "Fed hikes and new tariffs",
+          "Concentration in large US tech",
+          "Fed tightening",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
@@ -6396,14 +6299,14 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "US session of 30 Nov not yet traded at run time; latest close 27 Nov"
+        "30 Nov close not available at fetch time; latest close 27 Nov"
       ],
       "currency": "USD",
       "price": {
         "value": 160.18,
         "as_of": "2026-11-27",
-        "source": "FinancialContent quote page: 'Official Closing Price' 160.18, updated 1:10 PM EST 27 Nov 2026 (half-day session), +2.10 (+1.33%), Prev. Close 158.08; earlier closes from prior runs",
-        "url": "https://markets.financialcontent.com/stocks/quote?Symbol=xom",
+        "source": "StockAnalysis XOM price history (fetched 1 Dec 2026): newest row Nov 27, 2026 close 160.18 (Nov 25 158.08), 30 Nov row not yet shown; earlier closes from prior runs",
+        "url": "https://stockanalysis.com/stocks/xom/history/",
         "points": 260
       },
       "series": [
@@ -7534,51 +7437,23 @@
       },
       "fundamentals": [
         {
-          "label": "Q3 2026 GAAP earnings / EPS",
-          "value": "$15.4bn / $3.72",
+          "label": "Net income / EPS Q3 2026",
+          "value": "$15.413bn / diluted EPS $3.72 (adjusted $4.23)",
           "as_of": "2026-09-30",
-          "source": "ExxonMobil IR",
+          "source": "ExxonMobil",
           "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
         },
         {
-          "label": "Q3 2026 adjusted earnings / EPS",
-          "value": "$17.5bn / $4.23",
-          "as_of": "2026-09-30",
-          "source": "ExxonMobil IR",
-          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
-        },
-        {
-          "label": "Q3 2026 operating / free cash flow",
-          "value": "$25.7bn / $19.1bn",
-          "as_of": "2026-09-30",
-          "source": "ExxonMobil IR",
-          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
-        },
-        {
-          "label": "Quarterly dividend",
-          "value": "$1.07, record 16 Nov, payable 10 Dec 2026",
+          "label": "Dividend / buybacks",
+          "value": "Q4 dividend $1.07 (paid 10 Dec); Q3 buyback $5.1bn; $20bn planned for 2027",
           "as_of": "2026-10-30",
-          "source": "ExxonMobil IR",
+          "source": "ExxonMobil",
           "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
         },
         {
-          "label": "Shareholder returns",
-          "value": "Q3 $9.4bn ($4.3bn dividends + $5.1bn buybacks); $20bn buybacks planned for 2027",
-          "as_of": "2026-10-30",
-          "source": "ExxonMobil IR",
-          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
-        },
-        {
-          "label": "Net debt",
-          "value": "$22.1bn ($34.3bn debt less $12.2bn cash)",
-          "as_of": "2026-09-30",
-          "source": "ExxonMobil IR",
-          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"
-        },
-        {
-          "label": "P/E / forward P/E / yield",
-          "value": "16.96 / 11.57 / 2.60% (at $164.47)",
-          "as_of": "2026-11-10",
+          "label": "P/E / yield",
+          "value": "16.49 trailing, 11.21 forward; dividend yield 2.68%",
+          "as_of": "2026-11-20",
           "source": "StockAnalysis",
           "url": "https://stockanalysis.com/stocks/xom/?ksid=3031576619"
         }
@@ -7586,68 +7461,47 @@
       "news": [
         {
           "date": "2026-11-29",
-          "headline": "OPEC+ fails to agree 2027 output policy after Iraq holds up capacity assessment; targets for the subsequent period deferred to the June 2027 meeting. Rystad sees a 5m bpd oil surplus next year",
-          "source": "Reuters via TimesLIVE",
-          "url": "https://www.timeslive.co.za/news/world/2026-11-29-opec-fails-to-agree-on-key-2027-decisions-as-rifts-emerge/",
-          "impact": "negative"
+          "headline": "OPEC+ defers 2027 output targets to June 2027; Brent and WTI head for 18-19% November losses",
+          "source": "Oil & Gas Journal",
+          "url": "https://ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+          "impact": "neutral"
         },
         {
           "date": "2026-11-28",
-          "headline": "Exxon down 14.46% in November through 27 Nov close ($160.18), on pace for worst month since March 2020 from a record $187.25 on 30 Oct; no company-specific cause identified",
-          "source": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/",
+          "headline": "Exxon shares slip over 14% in November from a record $187.25 as oil loses its war-risk premium",
+          "source": "Finexus",
+          "url": "https://api.finexus.net/api/news/earnings/130345/html",
           "impact": "negative"
         },
         {
-          "date": "2026-11-26",
-          "headline": "Brent rises for a 3rd session above $95 on rising Mideast tensions; OPEC+ ministers meet 29 Nov on 2027 output policy",
-          "source": "Trading Economics (Brent news stream)",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/601699",
+          "date": "2026-11-20",
+          "headline": "Exxon takes $4bn FID on Angola Kizomba fields and makes a discovery",
+          "source": "StockAnalysis (Reuters headline)",
+          "url": "https://stockanalysis.com/stocks/xom/?ksid=3031576619",
           "impact": "positive"
         },
         {
-          "date": "2026-11-25",
-          "headline": "Brent January futures +3.51% to $94.61, WTI +1.99% to $83.68",
-          "source": "TradingKey",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262322956-market-recap-sp-nasdaq-nvidia-pce-gold-breaks-3500-tradingkey",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-11-24",
-          "headline": "IBD: 'Exxon Got Walloped': $340 Million Legal Blow Paves The Way For More (headline only; details not retrieved)",
-          "source": "Investor's Business Daily via FinancialContent",
-          "url": "https://markets.financialcontent.com/stocks/quote?Symbol=XOM",
+          "date": "2026-11-18",
+          "headline": "ExxonMobil falls 4% as Brent settles at $91.95",
+          "source": "TokenPost",
+          "url": "https://www.tokenpost.com/news/investing/60946",
           "impact": "negative"
+        },
+        {
+          "date": "2026-11-15",
+          "headline": "ExxonMobil starts production at Uaru, Guyana",
+          "source": "StockAnalysis (Business Wire headline)",
+          "url": "https://stockanalysis.com/stocks/xom/?ksid=3031576619",
+          "impact": "positive"
         }
       ],
       "analysts": [
         {
-          "label": "StockAnalysis consensus",
-          "value": "Buy (26 analysts); price target $185.05",
-          "as_of": "2026-11-10",
+          "label": "Consensus",
+          "value": "Buy (26 analysts), average target $184.18",
+          "as_of": "2026-11-20",
           "source": "StockAnalysis",
           "url": "https://stockanalysis.com/stocks/xom/?ksid=3031576619"
-        },
-        {
-          "label": "Bernstein",
-          "value": "Outperform; target cut to $186 from $193",
-          "as_of": "2026-11-12",
-          "source": "Stocktwits (The Fly)",
-          "url": "https://stocktwits.com/news-articles/markets/equity/xom-cvx-cop-this-analyst-trims-price-targets-warns-oil-stocks-may-struggle-to-appreciate/cNbbN7xR9Oa"
-        },
-        {
-          "label": "Barclays",
-          "value": "Overweight; target raised to $206 from $200",
-          "as_of": "2026-11-13",
-          "source": "Blockchain.News",
-          "url": "https://blockchain.news/news/20261118-price-prediction-price-xom-analysts-are-split-as-action-stays"
-        },
-        {
-          "label": "Wall Street average price target",
-          "value": "$184.18 (3 Strong Buy, 6 Buy, 17 Hold, 0 Sell)",
-          "as_of": "2026-11-28",
-          "source": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/11/28/exxon-stock-is-on-pace-for-its-worst-month-since-march-2020/"
         }
       ],
       "recommendation": {
@@ -7655,7 +7509,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 62,
-        "thesis": "No new US close yet today; Exxon last closed at $160.18 on 27 Nov, above its 200-day average but below its 20- and 50-day averages, so the model stays at HOLD. November has been its worst month since March 2020 (-14.5%) with no company-specific cause, and OPEC+ failed to agree 2027 output policy amid forecasts of a large 2026-27 oil surplus. The Street's average target of $184 sits well above the price; a close below $156.90 would break the stop.",
+        "thesis": "XOM fell about 14% in November as oil lost its war-risk premium, and it is now below its falling 50-day average but still above the 200-day, so the balanced model says HOLD. Q3 earnings, buybacks and new Guyana and Angola projects support the fundamentals; the oil price is the swing factor after OPEC+ deferred its 2027 decision.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -7665,9 +7519,8 @@
           "horizon": "3–6 weeks"
         },
         "risks": [
-          "Oil price swings on Mideast headlines",
-          "Reported $340M legal setback (details unverified)",
-          "Oil surplus forecasts after OPEC+ deferred 2027 quotas",
+          "Further oil price weakness",
+          "OPEC+ discord (Iraq quota dispute)",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
