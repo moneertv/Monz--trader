@@ -1,7 +1,7 @@
 {
   "ASE:JOPH": "REDUCE",
   "ASE:RJAL": "REDUCE",
-  "GOLD:GLOBAL": "HOLD",
+  "GOLD:GLOBAL": "REDUCE",
   "US:ASML": "REDUCE",
   "US:HLAL": "HOLD",
   "US:SPUS": "HOLD",
