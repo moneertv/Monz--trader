@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T12:49:31.962Z",
+  "generated_at": "2026-12-04T12:49:22.744Z",
   "generator": "Monz Trader scheduled research (trader-skill)",
   "disclaimer": "Research summary built from cited public sources and a rules-based price model. Not financial advice.",
   "assets": [
@@ -675,7 +675,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 80,
-        "thesis": "JOPH rose 0.32 to 13.72 JOD on 3 Dec, a second straight gain, but it is still below its falling 50-day average (14.18), so the trend model keeps REDUCE. Nine-month profit fell about 25% year on year on input costs; the unchanged Q4 phosphoric acid price is a modest support, while oil above $96 after new Hormuz tanker strikes keeps energy costs a risk. A close above the 50-day average would weaken the sell case.",
+        "thesis": "JOPH closed at 13.72 JOD on Thursday 3 Dec, up from 13.15 on 30 Nov, but it is still about 3% below its 50-day average, so the trend model says REDUCE. Phosphate and DAP prices remain firm (JPMC/Coromandel kept Q4 phosphoric acid at $1,700/t), which supports earnings, but there is no fresh company news to override the weak trend. ASE was closed today (Friday).",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1383,6 +1383,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-03",
+          "headline": "Brent settles at $92.94 (-2.5%), WTI $84.36 (-3%) as US output hits a record 14.09m b/d and crude stocks rise 3.3m bbl, outweighing another Hormuz tanker explosion",
+          "source": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-02",
           "headline": "Brent tops $96 as Iran reports two more tanker mine strikes in Hormuz; Middle East oil flows down to ~9m bpd (higher energy and jet-fuel cost risk)",
           "source": "OilPrice.com",
@@ -1409,13 +1416,6 @@
           "source": "Travel PR News",
           "url": "https://travelprnews.com/article/royal-jordanian-and-tourism-partners-explore-joint-campaigns-to-bring-more-visitors-to-jordan/",
           "impact": "neutral"
-        },
-        {
-          "date": "2026-11-17",
-          "headline": "RJ operates one-off A320neo Amman-Manchester charter on 21-22 Nov",
-          "source": "AeroRoutes",
-          "url": "https://www.aeroroutes.com/eng/261117-rjnov26man",
-          "impact": "neutral"
         }
       ],
       "analysts": [],
@@ -1424,7 +1424,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 30,
-        "thesis": "RJAL closed unchanged at 0.52 JOD on 3 Dec on very thin OTC volume (1,035 shares). The trend model's score eased, so it moves from REDUCE to HOLD; 0.52 is now the breakdown level. H1 profit collapsed on fuel and financing costs and oil above $96 after new Hormuz tanker strikes is a headwind; the illiquidity makes price signals weak.",
+        "thesis": "RJAL is flat at 0.52 JOD on thin OTC trading, slightly below its 50-day average, so the model says HOLD. Lower oil on 3 Dec (Brent -2.5%) eases fuel costs a little, while Gulf shipping attacks keep regional travel risk high. 0.52 is the stop the model watches.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1452,27 +1452,19 @@
       "market": "GOLD",
       "held": true,
       "data_gaps": [
-        "no final PAX Gold close for 2 Dec found (CoinGlass showed the day in progress); latest close is 1 Dec",
+        "4 Dec PAX Gold close not final at run time (spot was down ~2.7% early Friday)",
         "closes mix CoinGlass and Coinranking sources from earlier runs",
         "November WGC ETF flow data not yet published"
       ],
       "currency": "JOD",
       "price": {
-        "value": 81.83,
-        "as_of": "2026-12-01",
-        "source": "CoinGlass PAXG historical data (fetched 2 Dec 2026): 30 Nov close $3,610.6, 1 Dec close $3,589.8, converted to JOD/g 24K at 0.709/31.1034768; earlier closes from prior runs (CoinGlass/Coinranking); re-checked 3 Dec 2026: CoinGlass still showed 2 Dec as in progress ($3,630.6), so no newer final close was added",
+        "value": 84.61,
+        "as_of": "2026-12-03",
+        "source": "CoinGlass PAXG historical data (fetched 4 Dec 2026): 2 Dec close $3,631.0, 3 Dec close $3,711.6 (4 Dec in progress, not used), converted to JOD/g 24K at 0.709/31.1034768; earlier closes from prior runs",
         "url": "https://www.coinglass.com/currencies/PAXG/historical-data",
-        "points": 260
+        "points": 262
       },
       "series": [
-        [
-          "2026-02-25",
-          118
-        ],
-        [
-          "2026-02-26",
-          118.44
-        ],
         [
           "2026-02-27",
           120.61
@@ -2504,75 +2496,83 @@
         [
           "2026-12-01",
           81.83
+        ],
+        [
+          "2026-12-02",
+          82.77
+        ],
+        [
+          "2026-12-03",
+          84.61
         ]
       ],
       "technical": {
         "strategy": "balanced",
-        "action": "HOLD",
-        "score": -8,
-        "confidence": 64,
+        "action": "REDUCE",
+        "score": -18,
+        "confidence": 85,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 95.51,
-          "stop": 80.49,
-          "riskReward": null,
+          "target": 74.45552653904238,
+          "stop": 94.76447346095762,
+          "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 81.83,
-          "sma20": 83.88149999999999,
-          "sma50": 88.9814,
-          "sma200": 95.33960000000003,
-          "rsi14": 37.55200938529839,
-          "macd": -2.1257465432476153,
-          "macdSignal": -2.37565957509657,
-          "macdHist": 0.24991303184895486,
-          "bbUpper": 89.79739215587978,
-          "bbLower": 77.9656078441202,
-          "bbPctB": 0.32661110565031093,
-          "change20": -9.739686741672182,
-          "change60": -13.553771392351576,
-          "volAnnualPct": 25.446844528203044,
+          "price": 84.61,
+          "sma20": 83.40349999999998,
+          "sma50": 88.55319999999998,
+          "sma200": 95.14225000000002,
+          "rsi14": 48.50652774367298,
+          "macd": -1.7050854042707044,
+          "macdSignal": -2.1790174150361024,
+          "macdHist": 0.4739320107653979,
+          "bbUpper": 88.45726264204256,
+          "bbLower": 78.3497373579574,
+          "bbPctB": 0.6193665082292417,
+          "change20": -4.287330316742088,
+          "change60": -10.52241962774958,
+          "volAnnualPct": 24.266525402777546,
           "support": 80.49,
           "resistance": 95.51,
           "maxDrawdownPct": -32.053013675502285,
-          "flatDaysPct": 3.3333333333333335,
-          "points": 260
+          "flatDaysPct": 1.6666666666666667,
+          "points": 262
         },
         "factors": {
-          "trend": -97.73607459806504,
-          "momentum": -51.06628975139188,
-          "meanReversion": 41.52331019773537,
-          "risk": -1.3405335846091333,
+          "trend": -92.67375825335951,
+          "momentum": -23.194160522467513,
+          "meanReversion": -3.428309852936957,
+          "risk": 2.2004237916673617,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -19.54721491961301,
-          "momentum": -7.659943462708782,
-          "meanReversion": 14.53315856920738,
-          "risk": -0.20108003769137,
+          "trend": -18.5347516506719,
+          "momentum": -3.4791240783701265,
+          "meanReversion": -1.199908448527935,
+          "risk": 0.33006356875010423,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 8.0%",
+            "price below 50-day average by 4.5%",
             "below 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -9.7%",
-            "60-day change -13.6%",
+            "20-day change -4.3%",
+            "60-day change -10.5%",
             "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 38: below the middle (a dip)",
-            "at 33% of its Bollinger band (0% = lower band)"
+            "RSI 49: neutral",
+            "at 62% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
-            "annualised volatility 25%",
+            "annualised volatility 24%",
             "max drawdown -32% over the period"
           ],
           "liquidity": [
@@ -2582,12 +2582,13 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 8.0%. Also, 20-day change -9.7%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 25% a year; recent range 80.49–95.51 JOD.",
+        "thesis": "The trend is negative: price below 50-day average by 4.5%. Also, 20-day change -4.3%. Volatility is 24% a year; recent range 80.49–95.51 JOD.",
         "risks": [
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 95.51 (breakout) or below 80.49 (breakdown)"
+          "a close above 94.76 JOD",
+          "price recovering above the 50-day average (88.55)"
         ]
       },
       "fundamentals": [
@@ -2615,6 +2616,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-04",
+          "headline": "Spot gold falls 2.7% to $3,631.58 early Friday, erasing much of Thursday's 3%+ rally, as the dollar hits a 21-month high; FedWatch shows 91% odds of a 25bp hike on 8–9 Dec ahead of the November payrolls report",
+          "source": "Political.org (Reuters-style wire)",
+          "url": "https://political.org/2026/12/03/gold-falls-more-than-2-as-dollar-hits-21-month-high-ahead-of-key-us-jobs-report/",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-03",
           "headline": "Gold holds near $3,652 after a 2% jump on 2 Dec; ADP shows only 76,000 private jobs in November; markets price ~91% odds of a 25bp Fed hike on 9 Dec",
           "source": "ANC Stock Investments (citing Reuters/CME FedWatch)",
@@ -2641,28 +2649,21 @@
           "source": "Kitco",
           "url": "https://www.kitco.com/news/article/2026-11-19/gold-falls-below-3650-silver-tumbles-fed-rate-concerns-pressure-metals",
           "impact": "negative"
-        },
-        {
-          "date": "2026-11-19",
-          "headline": "GLD and IAU see 30-day outflows of $1.37bn and $279mn; central banks bought 321t in Q3",
-          "source": "TradingNews",
-          "url": "https://www.tradingnews.com/news/gold-breaks-to-3683-as-fed-hike-bets-bite-central-banks-321-tons-back-3890-usd-rebound",
-          "impact": "neutral"
         }
       ],
       "analysts": [],
       "recommendation": {
-        "action": "HOLD",
-        "technical_action": "HOLD",
+        "action": "REDUCE",
+        "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 64,
-        "thesis": "No final PAX Gold close after 1 Dec was available, so the model still reads 81.83 JOD per gram: below falling 50- and 200-day averages but only mildly negative, so HOLD. Spot gold rose about 2% on 2 Dec to roughly $3,650 after weak ADP jobs data, but a near-certain Fed hike on 9 Dec and a dollar near 105 cap gains. Friday's payrolls are the next catalyst; 80.49 JOD is the key support.",
+        "confidence": 85,
+        "thesis": "Gold (PAX Gold proxy) closed 3 Dec at 84.61 JOD/g after a two-day rally, but it is still 4.5% below its 50-day average with a negative 20-day change, so the balanced model moved from HOLD to REDUCE. Early on 4 Dec spot gold gave back 2.7% as the dollar hit a 21-month high and markets price a 91% chance of a Fed hike on 9 Dec, a headwind for gold.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 95.51,
-          "stop": 80.49,
-          "riskReward": null,
+          "target": 74.45552653904238,
+          "stop": 94.76447346095762,
+          "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "risks": [
@@ -2671,7 +2672,8 @@
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 95.51 (breakout) or below 80.49 (breakdown)"
+          "a close above 94.76 JOD",
+          "price recovering above the 50-day average (88.55)"
         ]
       }
     },
@@ -2681,21 +2683,17 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "1 Dec close not found; series goes from 30 Nov to 2 Dec"
+        "3 Dec close not yet on any readable price-history page; GuruFocus shows $1,368.22 (+4.3%) at 16:03 but does not call it the close, so it was not used"
       ],
       "currency": "USD",
       "price": {
         "value": 1311.45,
         "as_of": "2026-12-02",
-        "source": "StockScan price history (fetched 3 Dec 2026): 'latest closing price is $1,311.45, as of December 2, 2026'; 1 Dec close not found; earlier closes from prior runs",
-        "url": "https://stockscan.io/stocks/ASML/price-history",
+        "source": "TipRanks historical prices (fetched 4 Dec 2026): 1 Dec 2026 close 1,332.50, 2 Dec close 1,311.45; 3 Dec close not yet listed on any readable page; earlier closes from prior runs",
+        "url": "https://www.tipranks.com/stocks/asml/historical-prices",
         "points": 261
       },
       "series": [
-        [
-          "2025-11-17",
-          1020
-        ],
         [
           "2025-11-18",
           1004.06
@@ -3729,6 +3727,10 @@
           1316.13
         ],
         [
+          "2026-12-01",
+          1332.5
+        ],
+        [
           "2026-12-02",
           1311.45
         ]
@@ -3736,31 +3738,31 @@
       "technical": {
         "strategy": "balanced",
         "action": "REDUCE",
-        "score": -24,
-        "confidence": 68,
+        "score": -19,
+        "confidence": 66,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 926.7068400008416,
-          "stop": 1696.1931599991585,
+          "target": 926.0753014597556,
+          "stop": 1696.8246985402445,
           "riskReward": 1,
           "horizon": "3–6 weeks"
         },
         "indicators": {
           "price": 1311.45,
-          "sma20": 1408.7220000000002,
-          "sma50": 1592.438,
-          "sma200": 1598.326000000001,
-          "rsi14": 37.60708428348439,
-          "macd": -80.54312451542887,
-          "macdSignal": -78.40214029813919,
-          "macdHist": -2.1409842172896845,
-          "bbUpper": 1587.4791684951995,
-          "bbLower": 1229.964831504801,
-          "bbPctB": 0.22792140080633322,
-          "change20": -16.249441215914175,
-          "change60": -20.33422630437556,
-          "volAnnualPct": 52.61019346733639,
+          "sma20": 1399.0400000000002,
+          "sma50": 1584.8616000000004,
+          "sma200": 1597.955450000001,
+          "rsi14": 38.16101388606999,
+          "macd": -77.2642757268427,
+          "macdSignal": -77.90589505324594,
+          "macdHist": 0.6416193264032444,
+          "bbUpper": 1571.8983717199844,
+          "bbLower": 1226.181628280016,
+          "bbPctB": 0.24664229701906365,
+          "change20": -14.067516741583342,
+          "change60": -23.52526124276918,
+          "volAnnualPct": 52.586781368821875,
           "support": 1266.22,
           "resistance": 1867.31,
           "maxDrawdownPct": -36.35294354190124,
@@ -3769,34 +3771,35 @@
         },
         "factors": {
           "trend": -100,
-          "momentum": -85,
-          "meanReversion": 47.30700524290903,
-          "risk": -82.83058040200916,
+          "momentum": -45,
+          "meanReversion": 44.79892746368121,
+          "risk": -82.76034410646562,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
           "trend": -20,
-          "momentum": -12.75,
-          "meanReversion": 16.55745183501816,
-          "risk": -12.424587060301373,
+          "momentum": -6.75,
+          "meanReversion": 15.679624612288423,
+          "risk": -12.414051615969843,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 17.6%",
+            "price below 50-day average by 17.3%",
             "below 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -16.2%",
-            "60-day change -20.3%",
-            "MACD below its signal line"
+            "20-day change -14.1%",
+            "60-day change -23.5%",
+            "MACD above its signal line",
+            "MACD just crossed up"
           ],
           "meanReversion": [
             "RSI 38: below the middle (a dip)",
-            "at 23% of its Bollinger band (0% = lower band)"
+            "at 25% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
             "annualised volatility 53%",
@@ -3809,14 +3812,14 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 17.6%. Also, 20-day change -16.2%. Volatility is 53% a year; recent range 1266–1867 USD.",
+        "thesis": "The trend is negative: price below 50-day average by 17.3%. Also, 20-day change -14.1%. Volatility is 53% a year; recent range 1266–1867 USD.",
         "risks": [
           "high volatility (53% a year): position size accordingly",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 1696 USD",
-          "price recovering above the 50-day average (1592)"
+          "a close above 1697 USD",
+          "price recovering above the 50-day average (1585)"
         ]
       },
       "fundamentals": [
@@ -3852,6 +3855,20 @@
       "news": [
         {
           "date": "2026-12-03",
+          "headline": "ASML shares rise 4.3% to $1,368.22 on 3 Dec (intraday report); trailing P/E 33.7x vs 5-year median 38.9x, forward P/E 21.4x",
+          "source": "GuruFocus",
+          "url": "https://www.gurufocus.com/news/9238692/asml-holding-nv-asml-shares-surge-43-what-gf-score-of-98-tells-investors",
+          "impact": "positive"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "Wall Street mixed: Nasdaq +0.34%, S&P 500 +0.06% to 7,405.98, Dow -0.2%; Nvidia CEO faces Congress on China chip exports; 10-year yield near 5.07% ahead of an expected Fed hike on 9 Dec",
+          "source": "The Motley Fool via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
+          "impact": "neutral"
+        },
+        {
+          "date": "2026-12-03",
           "headline": "Dutch parliament urges US Congress to reject the MATCH Act; JPMorgan sees ~10% hit to ASML's 2028 revenue",
           "source": "NL Times",
           "url": "https://nltimes.nl/2026/12/03/dutch-lawmakers-urge-us-congress-reject-law-cut-asmls-revenue-10",
@@ -3870,20 +3887,6 @@
           "source": "The Company Chronicle",
           "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026",
           "impact": "negative"
-        },
-        {
-          "date": "2026-12-01",
-          "headline": "ASML ranks first in a December investor poll (1,097 participants); Tradegate price EUR 1,217.20; Q4 results due 27 Jan 2027",
-          "source": "ad-hoc-news.de",
-          "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/asml-tops-december-buy-list-even-as-shares-slide-analysts-see-value-beneath-the-political-noise/70573364",
-          "impact": "neutral"
-        },
-        {
-          "date": "2026-12-01",
-          "headline": "Nasdaq +1.3%, S&P 500 +0.8% as the bruised AI trade steadies; traders almost fully price a Fed hike next week",
-          "source": "MarketScreener (Reuters)",
-          "url": "https://www.marketscreener.com/news/nasdaq-and-s-p-500-notch-gains-as-bruised-ai-trade-steadies-ce7851dfd088f323",
-          "impact": "positive"
         }
       ],
       "analysts": [
@@ -3906,13 +3909,13 @@
         "action": "REDUCE",
         "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 68,
-        "thesis": "ASML closed at 1,311.45 USD on 2 Dec, about 18% below its 50-day average and under the 200-day, so the model keeps REDUCE. Chip stocks fell 2.6% on 2 Dec on MATCH Act worries and Nvidia's export-control testimony; the Dutch parliament is lobbying Congress against the bill, but JPMorgan sees up to a 10% hit to 2028 revenue if it passes.",
+        "confidence": 66,
+        "thesis": "The last confirmed ASML close is 1,311.45 USD on 2 Dec, about 17% below its 50-day average after a sharp November sell-off, so the model says REDUCE. An intraday report shows the stock up 4.3% to about $1,368 on 3 Dec as chip stocks rebounded, but the US MATCH Act on China tool sales remains the key overhang.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 926.7068400008416,
-          "stop": 1696.1931599991585,
+          "target": 926.0753014597556,
+          "stop": 1696.8246985402445,
           "riskReward": 1,
           "horizon": "3–6 weeks"
         },
@@ -3923,8 +3926,8 @@
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 1696 USD",
-          "price recovering above the 50-day average (1592)"
+          "a close above 1697 USD",
+          "price recovering above the 50-day average (1585)"
         ]
       }
     },
@@ -3934,22 +3937,17 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "StockScan labels the 67.94 close as of 3 Dec; recorded as the 2 Dec close because the 3 Dec session had not closed at fetch time",
         "current holdings count not verified"
       ],
       "currency": "USD",
       "price": {
-        "value": 67.94,
-        "as_of": "2026-12-02",
-        "source": "StockScan price history (fetched 3 Dec 2026): latest close $67.94 (page labels it 'as of December 03, 2026', before the 3 Dec US session closed, so recorded as the 2 Dec close); 30 Nov close 67.47 from QuiverQuant; earlier closes from prior runs",
-        "url": "https://stockscan.io/stocks/HLAL/price-history",
-        "points": 262
+        "value": 68.05,
+        "as_of": "2026-12-03",
+        "source": "QuiverQuant historical prices (fetched 4 Dec 2026): 3 Dec 2026 close 68.05 (2 Dec 67.94, 1 Dec 68.33, 30 Nov 67.47 match prior data); earlier closes from prior runs",
+        "url": "https://www.quiverquant.com/stock/HLAL/historical-prices/",
+        "points": 261
       },
       "series": [
-        [
-          "2025-11-18",
-          59.644
-        ],
         [
           "2025-11-19",
           59.6768
@@ -4985,12 +4983,16 @@
         [
           "2026-12-02",
           67.94
+        ],
+        [
+          "2026-12-03",
+          68.05
         ]
       ],
       "technical": {
         "strategy": "balanced",
         "action": "HOLD",
-        "score": -4,
+        "score": -6,
         "confidence": 63,
         "levels": {
           "entryLow": null,
@@ -5001,56 +5003,56 @@
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 67.94,
-          "sma20": 68.1795,
-          "sma50": 71.956704,
-          "sma200": 69.07873499999998,
-          "rsi14": 45.831669003553344,
-          "macd": -1.3887747946575644,
-          "macdSignal": -1.6096310343149958,
-          "macdHist": 0.2208562396574314,
-          "bbUpper": 72.3624179691744,
-          "bbLower": 63.9965820308256,
-          "bbPctB": 0.4713716594773103,
-          "change20": -3.5491198182850625,
-          "change60": -7.1389812624123365,
-          "volAnnualPct": 21.49841067112462,
+          "price": 68.05,
+          "sma20": 68.03434999999999,
+          "sma50": 71.80908000000001,
+          "sma200": 69.10891599999997,
+          "rsi14": 46.272487294874225,
+          "macd": -1.2483961843288682,
+          "macdSignal": -1.5373840647721169,
+          "macdHist": 0.28898788044324863,
+          "bbUpper": 72.00828906530244,
+          "bbLower": 64.06041093469754,
+          "bbPctB": 0.5019690790098742,
+          "change20": -4.091440812932512,
+          "change60": -6.659863329739634,
+          "volAnnualPct": 21.288173842623443,
           "support": 62.94,
           "resistance": 76.54,
           "maxDrawdownPct": -17.768487065586637,
           "flatDaysPct": 0,
-          "points": 262
+          "points": 261
         },
         "factors": {
-          "trend": -63.798300916886795,
-          "momentum": -13.474441797964921,
-          "meanReversion": 12.138527922478023,
-          "risk": 10.504767986626138,
+          "trend": -63.94237719903676,
+          "momentum": -14.685489911209316,
+          "meanReversion": 9.200637022221986,
+          "risk": 11.13547847212967,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -12.75966018337736,
-          "momentum": -2.021166269694738,
-          "meanReversion": 4.248484772867307,
-          "risk": 1.5757151979939206,
+          "trend": -12.788475439807353,
+          "momentum": -2.2028234866813974,
+          "meanReversion": 3.220222957777695,
+          "risk": 1.6703217708194504,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 5.6%",
+            "price below 50-day average by 5.2%",
             "below 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -3.5%",
-            "60-day change -7.1%",
+            "20-day change -4.1%",
+            "60-day change -6.7%",
             "MACD above its signal line"
           ],
           "meanReversion": [
             "RSI 46: neutral",
-            "at 47% of its Bollinger band (0% = lower band)"
+            "at 50% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
             "annualised volatility 21%",
@@ -5063,7 +5065,7 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 5.6%. Also, 20-day change -3.5%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 21% a year; recent range 62.94–76.54 USD.",
+        "thesis": "The trend is negative: price below 50-day average by 5.2%. Also, 20-day change -4.1%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 21% a year; recent range 62.94–76.54 USD.",
         "risks": [
           "signals use past prices only; they do not predict the future"
         ],
@@ -5103,6 +5105,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-03",
+          "headline": "Wall Street mixed: Nasdaq +0.34%, S&P 500 +0.06% to 7,405.98, Dow -0.2%; Nvidia CEO faces Congress on China chip exports; 10-year yield near 5.07% ahead of an expected Fed hike on 9 Dec",
+          "source": "The Motley Fool via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
+          "impact": "neutral"
+        },
+        {
           "date": "2026-12-02",
           "headline": "S&P 500 flat (-0.04%), Nasdaq -0.45%; chip index -2.6% and 10-year yield ~5.08%; energy ETF +0.9%",
           "source": "The Company Chronicle",
@@ -5130,7 +5139,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 63,
-        "thesis": "HLAL slipped to 67.94 USD on 2 Dec as chip stocks fell, staying below its falling 50-day average but near the 200-day; the balanced model's score is only mildly negative, so HOLD. The fund is tech-heavy; Friday's payrolls and the 9 Dec Fed decision (a hike ~91% priced) are the near-term catalysts.",
+        "thesis": "HLAL closed at 68.05 USD on 3 Dec, about 5% below its 50-day average, with mixed signals, so the model says HOLD. US indices were flat-to-up on 3 Dec, but 10-year yields near 5% and an expected Fed hike next week weigh on equities.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -5155,26 +5164,18 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "30 Nov close not found; series goes from 27 Nov to 1 Dec",
-        "holdings count and Sharia advisor not verified"
+        "holdings count and Sharia advisor not verified",
+        "1 Dec close corrected to 55.61 from StockAlarm (a prior run had 55.24)"
       ],
       "currency": "USD",
       "price": {
-        "value": 55.4,
-        "as_of": "2026-12-02",
-        "source": "StockScan price history (fetched 3 Dec 2026): 'latest closing price was $55.40 as of December 2, 2026'; earlier closes from prior runs",
-        "url": "https://stockscan.io/stocks/SPUS/price-history",
-        "points": 261
+        "value": 55.66,
+        "as_of": "2026-12-03",
+        "source": "StockAlarm historical prices (fetched 4 Dec 2026): 30 Nov 55.01, 1 Dec 55.61 (corrects 55.24 from a prior run), 2 Dec 55.40, 3 Dec 55.66; StockScan also states 'latest closing stock price as of December 03, 2026, is $55.66'; earlier closes from prior runs",
+        "url": "https://pro.stockalarm.io/quote/SPUS/historical-prices",
+        "points": 262
       },
       "series": [
-        [
-          "2025-11-18",
-          49.3909
-        ],
-        [
-          "2025-11-19",
-          49.7887
-        ],
         [
           "2025-11-20",
           48.8639
@@ -6200,19 +6201,27 @@
           54.63
         ],
         [
+          "2026-11-30",
+          55.01
+        ],
+        [
           "2026-12-01",
-          55.24
+          55.61
         ],
         [
           "2026-12-02",
           55.4
+        ],
+        [
+          "2026-12-03",
+          55.66
         ]
       ],
       "technical": {
         "strategy": "balanced",
         "action": "HOLD",
-        "score": -1,
-        "confidence": 50,
+        "score": -4,
+        "confidence": 85,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -6222,57 +6231,56 @@
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 55.4,
-          "sma20": 55.70399999999999,
-          "sma50": 58.12179999999999,
-          "sma200": 55.754301500000004,
-          "rsi14": 46.353450493382006,
-          "macd": -1.0542613290990488,
-          "macdSignal": -1.1332332158140797,
-          "macdHist": 0.07897188671503086,
-          "bbUpper": 59.09202473115934,
-          "bbLower": 52.315975268840646,
-          "bbPctB": 0.4551361008076276,
-          "change20": -3.8361395591043235,
-          "change60": -6.067624528218718,
-          "volAnnualPct": 21.2602513092729,
+          "price": 55.66,
+          "sma20": 55.425500000000014,
+          "sma50": 57.947088,
+          "sma200": 55.80075550000001,
+          "rsi14": 47.78258925304974,
+          "macd": -0.8356664997231462,
+          "macdSignal": -1.0456697997860418,
+          "macdHist": 0.21000330006289558,
+          "bbUpper": 58.3080169922355,
+          "bbLower": 52.542983007764526,
+          "bbPctB": 0.5406762563120436,
+          "change20": -5.114217524718723,
+          "change60": -4.690312008233,
+          "volAnnualPct": 21.08336708418981,
           "support": 51.62,
           "resistance": 61.1232,
           "maxDrawdownPct": -15.54761530809905,
           "flatDaysPct": 0,
-          "points": 261
+          "points": 262
         },
         "factors": {
-          "trend": -53.62290219119392,
-          "momentum": -2.47980729285473,
-          "meanReversion": 11.808207718087328,
-          "risk": 11.219246072181303,
+          "trend": -46.999464042600664,
+          "momentum": -14.837494115340888,
+          "meanReversion": 3.102951488653025,
+          "risk": 11.74989874743057,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -10.724580438238783,
-          "momentum": -0.3719710939282095,
-          "meanReversion": 4.132872701330565,
-          "risk": 1.6828869108271953,
+          "trend": -9.399892808520132,
+          "momentum": -2.225624117301133,
+          "meanReversion": 1.0860330210285587,
+          "risk": 1.7624848121145857,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 4.7%",
+            "price below 50-day average by 3.9%",
             "below 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -3.8%",
-            "60-day change -6.1%",
-            "MACD above its signal line",
-            "MACD just crossed up"
+            "20-day change -5.1%",
+            "60-day change -4.7%",
+            "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 46: neutral",
-            "at 46% of its Bollinger band (0% = lower band)"
+            "RSI 48: neutral",
+            "at 54% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
             "annualised volatility 21%",
@@ -6285,7 +6293,7 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 4.7%. Also, RSI 46: neutral. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 21% a year; recent range 51.62–61.12 USD.",
+        "thesis": "The trend is negative: price below 50-day average by 3.9%. Also, 20-day change -5.1%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 21% a year; recent range 51.62–61.12 USD.",
         "risks": [
           "signals use past prices only; they do not predict the future"
         ],
@@ -6318,6 +6326,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-03",
+          "headline": "Wall Street mixed: Nasdaq +0.34%, S&P 500 +0.06% to 7,405.98, Dow -0.2%; Nvidia CEO faces Congress on China chip exports; 10-year yield near 5.07% ahead of an expected Fed hike on 9 Dec",
+          "source": "The Motley Fool via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
+          "impact": "neutral"
+        },
+        {
           "date": "2026-12-02",
           "headline": "S&P 500 flat (-0.04%), Nasdaq -0.45%; chip index -2.6% and 10-year yield ~5.08%; energy ETF +0.9%",
           "source": "The Company Chronicle",
@@ -6344,8 +6359,8 @@
         "action": "HOLD",
         "technical_action": "HOLD",
         "changed_reason": null,
-        "confidence": 50,
-        "thesis": "SPUS edged up to 55.40 USD on 2 Dec, just below its 200-day average and under the falling 50-day; the balanced model's score is close to neutral, so HOLD. The fund is tech-heavy and chip stocks fell 2.6% on 2 Dec; Friday's payrolls and the 9 Dec Fed decision are the near-term catalysts.",
+        "confidence": 85,
+        "thesis": "SPUS closed at 55.66 USD on 3 Dec, recovering from late-November lows but still about 4% below its 50-day average, so the model says HOLD. The tech-heavy Nasdaq gained on 3 Dec, but rate-hike expectations remain a headwind.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -6369,22 +6384,16 @@
       "name": "Exxon Mobil Corporation",
       "market": "US",
       "held": true,
-      "data_gaps": [
-        "30 Nov and 1 Dec closes taken from a daily stock-update article, not a full price-history table"
-      ],
+      "data_gaps": [],
       "currency": "USD",
       "price": {
-        "value": 163.06,
-        "as_of": "2026-12-02",
-        "source": "StockScan price history (fetched 3 Dec 2026): 2 Dec 2026 open 165.12, high 165.60, low 162.64, close 163.06; earlier closes from prior runs",
-        "url": "https://stockscan.io/stocks/XOM/price-history",
+        "value": 161.37,
+        "as_of": "2026-12-03",
+        "source": "StockAlarm historical prices (fetched 4 Dec 2026): Thu 3 Dec 2026 close $161.37 (2 Dec $163.06, 1 Dec $162.11 match prior data); earlier closes from prior runs",
+        "url": "https://pro.stockalarm.io/quote/XOM/historical-prices",
         "points": 261
       },
       "series": [
-        [
-          "2025-11-19",
-          114.32
-        ],
         [
           "2025-11-20",
           114
@@ -7420,13 +7429,17 @@
         [
           "2026-12-02",
           163.06
+        ],
+        [
+          "2026-12-03",
+          161.37
         ]
       ],
       "technical": {
         "strategy": "balanced",
         "action": "HOLD",
-        "score": 6,
-        "confidence": 51,
+        "score": 7,
+        "confidence": 52,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -7436,20 +7449,20 @@
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 163.06,
-          "sma20": 163.099,
-          "sma50": 168.0918,
-          "sma200": 155.34535000000002,
-          "rsi14": 46.31558660587882,
-          "macd": -2.674170277642702,
-          "macdSignal": -2.7039614795469236,
-          "macdHist": 0.029791201904221687,
-          "bbUpper": 170.6970936667312,
-          "bbLower": 155.50090633326877,
-          "bbPctB": 0.4974335667793389,
-          "change20": -7.536149702296568,
-          "change60": 2.1359223300970953,
-          "volAnnualPct": 26.057793106010447,
+          "price": 161.37,
+          "sma20": 162.757,
+          "sma50": 168.11480000000003,
+          "sma200": 155.41335000000004,
+          "rsi14": 43.42397495259555,
+          "macd": -2.5376516938088685,
+          "macdSignal": -2.670699519997562,
+          "macdHist": 0.13304782618869337,
+          "bbUpper": 169.99360606696408,
+          "bbLower": 155.52039393303593,
+          "bbPctB": 0.40416778340803966,
+          "change20": -4.066345639379354,
+          "change60": -1.1213235294117552,
+          "volAnnualPct": 26.109632608106764,
           "support": 156.9,
           "resistance": 186.08,
           "maxDrawdownPct": -20.111798287345383,
@@ -7457,36 +7470,35 @@
           "points": 261
         },
         "factors": {
-          "trend": -7.304509931946868,
-          "momentum": -0.8727541489920831,
-          "meanReversion": 9.365019478542614,
-          "risk": -3.1733793180313405,
+          "trend": -19.539948332777968,
+          "momentum": -3.5080296163409272,
+          "meanReversion": 22.189995614028746,
+          "risk": -3.3288978243202934,
           "liquidity": 30,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -1.4609019863893735,
-          "momentum": -0.13091312234881247,
-          "meanReversion": 3.2777568174899145,
-          "risk": -0.4760068977047011,
+          "trend": -3.9079896665555935,
+          "momentum": -0.5262044424511391,
+          "meanReversion": 7.766498464910061,
+          "risk": -0.499334673648044,
           "liquidity": 3,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 3.0%",
+            "price below 50-day average by 4.0%",
             "above 200-day average",
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change -7.5%",
-            "60-day change +2.1%",
-            "MACD above its signal line",
-            "MACD just crossed up"
+            "20-day change -4.1%",
+            "60-day change -1.1%",
+            "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 46: neutral",
-            "at 50% of its Bollinger band (0% = lower band)"
+            "RSI 43: below the middle (a dip)",
+            "at 40% of its Bollinger band (0% = lower band)"
           ],
           "risk": [
             "annualised volatility 26%",
@@ -7499,7 +7511,7 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The overbought/oversold reading is supportive: RSI 46: neutral. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 26% a year; recent range 156.90–186.08 USD.",
+        "thesis": "The overbought/oversold reading is supportive: RSI 43: below the middle (a dip). Also, price below 50-day average by 4.0%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 26% a year; recent range 156.90–186.08 USD.",
         "risks": [
           "signals use past prices only; they do not predict the future"
         ],
@@ -7532,6 +7544,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-03",
+          "headline": "Brent settles at $92.94 (-2.5%), WTI $84.36 (-3%) as US output hits a record 14.09m b/d and crude stocks rise 3.3m bbl, outweighing another Hormuz tanker explosion",
+          "source": "The Nation (Thailand)",
+          "url": "https://www.nationthailand.com/news/world/40074244",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-02",
           "headline": "Brent tops $96 as Iran reports two more tanker mine strikes in Hormuz; Middle East oil flows down to ~9m bpd",
           "source": "OilPrice.com",
@@ -7558,13 +7577,6 @@
           "source": "Finexus",
           "url": "https://api.finexus.net/api/news/earnings/130345/html",
           "impact": "negative"
-        },
-        {
-          "date": "2026-11-20",
-          "headline": "Exxon takes $4bn FID on Angola Kizomba fields and makes a discovery",
-          "source": "StockAnalysis (Reuters headline)",
-          "url": "https://stockanalysis.com/stocks/xom/?ksid=3031576619",
-          "impact": "positive"
         }
       ],
       "analysts": [
@@ -7580,8 +7592,8 @@
         "action": "HOLD",
         "technical_action": "HOLD",
         "changed_reason": null,
-        "confidence": 51,
-        "thesis": "XOM rose to 163.06 USD on 2 Dec, below its 50-day average but above the 200-day, so the balanced model says HOLD with a slightly positive score. Brent topped $96 after more tanker mine strikes in Hormuz, which supports oil producers, though ING sees a growing 2027 supply surplus. 156.90 is the support to watch.",
+        "confidence": 52,
+        "thesis": "XOM slipped to 161.37 USD on 3 Dec, below its 50-day average but with RSI in dip territory, so the balanced model says HOLD. Brent fell 2.5% to $92.94 on record US output and rising inventories, offsetting the Hormuz tanker risk premium; 156.90 is the support to watch.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
