@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T12:42:35.538Z",
+  "generated_at": "2026-12-08T12:43:24.878Z",
   "generator": "Monz Trader scheduled research (trader-skill)",
   "disclaimer": "Research summary built from cited public sources and a rules-based price model. Not financial advice.",
   "assets": [
@@ -12,15 +12,15 @@
       "data_gaps": [
         "no Q3-only figures or EPS found",
         "no named analyst coverage",
-        "ASE full daily table not fetched this run; 7 Dec close from the Performance Indicators box, earlier closes from prior runs"
+        "8 Dec close from the ASE Performance Indicators box; earlier closes from prior runs"
       ],
       "currency": "JOD",
       "price": {
-        "value": 14.05,
-        "as_of": "2026-12-07",
-        "source": "Amman Stock Exchange company historical page (fetched 7 Dec 2026): Performance Indicators 07/12/2026 Closing 14.05, Last Closing 13.85, Change +0.20; earlier closes from prior runs",
-        "url": "https://www.exchange.jo/en/company_historical/JOPH?page=16",
-        "points": 122
+        "value": 14.01,
+        "as_of": "2026-12-08",
+        "source": "Amman Stock Exchange company historical page (fetched 8 Dec 2026): Performance Indicators 08/12/2026 Closing 14.01, Last Closing 14.05, Change -0.04; earlier closes from prior runs",
+        "url": "https://www.exchange.jo/en/company_historical/JOPH?page=8",
+        "points": 123
       },
       "series": [
         [
@@ -510,55 +510,59 @@
         [
           "2026-12-07",
           14.05
+        ],
+        [
+          "2026-12-08",
+          14.01
         ]
       ],
       "technical": {
         "strategy": "trend",
-        "action": "REDUCE",
-        "score": -13,
-        "confidence": 78,
+        "action": "HOLD",
+        "score": -7,
+        "confidence": 60,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 12.75,
-          "stop": 15.279323675902676,
-          "riskReward": 1.0574920384946047,
+          "target": 16.12,
+          "stop": 12.75,
+          "riskReward": null,
           "horizon": "3–6 weeks"
         },
         "indicators": {
-          "price": 14.05,
-          "sma20": 13.372,
-          "sma50": 14.096599999999999,
+          "price": 14.01,
+          "sma20": 13.392500000000002,
+          "sma50": 14.054999999999998,
           "sma200": null,
-          "rsi14": 61.197836598223994,
-          "macd": -0.07539515252579676,
-          "macdSignal": -0.22421239203244403,
-          "macdHist": 0.14881723950664727,
-          "bbUpper": 13.951313568394799,
-          "bbLower": 12.792686431605201,
-          "bbPctB": 1.0851753152257828,
-          "change20": 0.14255167498218313,
-          "change60": -11.967418546365916,
-          "volAnnualPct": 26.026471435415253,
+          "rsi14": 59.9923790321786,
+          "macd": -0.030229476073397876,
+          "macdSignal": -0.1854158088406348,
+          "macdHist": 0.15518633276723692,
+          "bbUpper": 14.0317059218486,
+          "bbLower": 12.753294078151404,
+          "bbPctB": 0.9830211821365591,
+          "change20": 3.0147058823529527,
+          "change60": -12.601372426699943,
+          "volAnnualPct": 26.00527596032795,
           "support": 12.75,
           "resistance": 16.12,
           "maxDrawdownPct": -25.438596491228072,
           "flatDaysPct": 1.6666666666666667,
-          "points": 122
+          "points": 123
         },
         "factors": {
-          "trend": -47.644609338421944,
-          "momentum": -8.3646303928031,
-          "meanReversion": -20,
-          "risk": -3.0794143062457593,
+          "trend": -47.561366061899584,
+          "momentum": 1.8560786760119257,
+          "meanReversion": 0,
+          "risk": -3.0158278809838492,
           "liquidity": 56.666666666666664,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -14.293382801526583,
-          "momentum": -2.091157598200775,
-          "meanReversion": -3,
-          "risk": -0.4619121459368639,
+          "trend": -14.268409818569875,
+          "momentum": 0.4640196690029814,
+          "meanReversion": 0,
+          "risk": -0.4523741821475774,
           "liquidity": 5.666666666666666,
           "portfolio": 1.5
         },
@@ -569,13 +573,12 @@
             "50-day average falling"
           ],
           "momentum": [
-            "20-day change +0.1%",
-            "60-day change -12.0%",
+            "20-day change +3.0%",
+            "60-day change -12.6%",
             "MACD above its signal line"
           ],
           "meanReversion": [
-            "RSI 61: neutral",
-            "above upper Bollinger band"
+            "RSI 60: neutral"
           ],
           "risk": [
             "annualised volatility 26%",
@@ -588,14 +591,13 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The trend is negative: price below 50-day average by 0.3%. Also, RSI 61: neutral. Volatility is 26% a year; recent range 12.75–16.12 JOD.",
+        "thesis": "The trend is negative: price below 50-day average by 0.3%. Signals are mixed, so the rules suggest waiting for a clearer move. Volatility is 26% a year; recent range 12.75–16.12 JOD.",
         "risks": [
           "no company financials are included in this score",
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 15.28 JOD",
-          "price recovering above the 50-day average (14.10)"
+          "a close above 16.12 (breakout) or below 12.75 (breakdown)"
         ]
       },
       "fundamentals": [
@@ -681,17 +683,17 @@
       ],
       "analysts": [],
       "recommendation": {
-        "action": "REDUCE",
-        "technical_action": "REDUCE",
+        "action": "HOLD",
+        "technical_action": "HOLD",
         "changed_reason": null,
-        "confidence": 78,
-        "thesis": "JOPH rose 0.20 to 14.05 JOD on Monday 7 Dec, its second gain in a row, and now sits almost exactly on its 50-day average. The trend model still reads REDUCE because the 50-day average is falling and the price is 12% below where it was 60 days ago; a close above roughly 15.28 would invalidate the downtrend. Phosphate prices remain firm, but 9-month profit is down year on year and there was no new company disclosure in the last day.",
+        "confidence": 60,
+        "thesis": "JOPH slipped 0.04 to 14.01 JOD on 8 Dec, sitting right on its 50-day average after a two-day rally. The trend model has moved from REDUCE to HOLD because the price is no longer clearly below that average, but signals are mixed; a close above 16.12 or below 12.75 would set the next direction. Phosphate prices remain firm, while 9-month profit is down year on year and there was no new company disclosure today.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
-          "target": 12.75,
-          "stop": 15.279323675902676,
-          "riskReward": 1.0574920384946047,
+          "target": 16.12,
+          "stop": 12.75,
+          "riskReward": null,
           "horizon": "3–6 weeks"
         },
         "risks": [
@@ -701,8 +703,7 @@
           "signals use past prices only; they do not predict the future"
         ],
         "invalidation": [
-          "a close above 15.28 JOD",
-          "price recovering above the 50-day average (14.10)"
+          "a close above 16.12 (breakout) or below 12.75 (breakdown)"
         ]
       }
     },
@@ -715,15 +716,15 @@
         "Q3/9M 2026 results not found",
         "no named analyst coverage",
         "status of Riyadh/Dammam flights not confirmed",
-        "7 Dec close from the Performance Indicators box; earlier closes from prior runs"
+        "8 Dec close from the ASE Performance Indicators box (thin OTC trade); earlier closes from prior runs"
       ],
       "currency": "JOD",
       "price": {
         "value": 0.51,
-        "as_of": "2026-12-07",
-        "source": "Amman Stock Exchange company historical page (fetched 7 Dec 2026): Performance Indicators 07/12/2026 Closing 0.51, Last Closing 0.51, Change 0.00 (170 shares, OTC); earlier closes from prior runs",
-        "url": "https://www.exchange.jo/en/company_historical/RJAL?page=20",
-        "points": 141
+        "as_of": "2026-12-08",
+        "source": "Amman Stock Exchange company historical page (fetched 8 Dec 2026): Performance Indicators 08/12/2026 Closing 0.51, Last Closing 0.51, Change 0.00 (134 shares, OTC); earlier closes from prior runs",
+        "url": "https://www.exchange.jo/en/company_historical/RJAL?page=12",
+        "points": 142
       },
       "series": [
         [
@@ -1289,13 +1290,17 @@
         [
           "2026-12-07",
           0.51
+        ],
+        [
+          "2026-12-08",
+          0.51
         ]
       ],
       "technical": {
         "strategy": "trend",
         "action": "REDUCE",
-        "score": -18,
-        "confidence": 44,
+        "score": -21,
+        "confidence": 45,
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1306,44 +1311,44 @@
         },
         "indicators": {
           "price": 0.51,
-          "sma20": 0.5204999999999999,
-          "sma50": 0.5271999999999999,
+          "sma20": 0.5194999999999997,
+          "sma50": 0.5259999999999999,
           "sma200": null,
           "rsi14": 19.41437525051964,
-          "macd": -0.0034091371154350014,
-          "macdSignal": -0.002565939316548078,
-          "macdHist": -0.0008431977988869236,
-          "bbUpper": 0.5307083557106806,
-          "bbLower": 0.5102916442893191,
-          "bbPctB": -0.01428458693959432,
+          "macd": -0.003773856706059675,
+          "macdSignal": -0.002807522794450397,
+          "macdHist": -0.0009663339116092779,
+          "bbUpper": 0.5297083557106805,
+          "bbLower": 0.509291644289319,
+          "bbPctB": 0.034694897530849346,
           "change20": -3.7735849056603765,
           "change60": -1.9230769230769273,
-          "volAnnualPct": 22.63894440302765,
+          "volAnnualPct": 22.451546578787728,
           "support": 0.51,
           "resistance": 0.57,
           "maxDrawdownPct": -10.526315789473673,
           "flatDaysPct": 75,
-          "points": 141
+          "points": 142
         },
         "factors": {
-          "trend": -44.87944123864372,
+          "trend": -45.38146395017682,
           "momentum": -33.94049346879536,
-          "meanReversion": 71.75687424844108,
-          "risk": 7.083166790917048,
+          "meanReversion": 51.75687424844108,
+          "risk": 7.645360263636817,
           "liquidity": -90,
           "portfolio": 30
         },
         "contributions": {
-          "trend": -13.463832371593117,
+          "trend": -13.614439185053048,
           "momentum": -8.48512336719884,
-          "meanReversion": 10.763531137266162,
-          "risk": 1.0624750186375571,
+          "meanReversion": 7.7635311372661615,
+          "risk": 1.1468040395455226,
           "liquidity": -9,
           "portfolio": 1.5
         },
         "why": {
           "trend": [
-            "price below 50-day average by 3.3%",
+            "price below 50-day average by 3.0%",
             "20-day average below 50-day",
             "50-day average falling"
           ],
@@ -1353,11 +1358,10 @@
             "MACD below its signal line"
           ],
           "meanReversion": [
-            "RSI 19: oversold",
-            "below lower Bollinger band"
+            "RSI 19: oversold"
           ],
           "risk": [
-            "annualised volatility 23%",
+            "annualised volatility 22%",
             "max drawdown -11% over the period"
           ],
           "liquidity": [
@@ -1367,7 +1371,7 @@
             "not in your portfolio yet (adds diversification)"
           ]
         },
-        "thesis": "The overbought/oversold reading is supportive: RSI 19: oversold. Also, price below 50-day average by 3.3%. Volatility is 23% a year; recent range 0.510–0.570 JOD.",
+        "thesis": "The overbought/oversold reading is supportive: RSI 19: oversold. Also, price below 50-day average by 3.0%. Volatility is 22% a year; recent range 0.510–0.570 JOD.",
         "risks": [
           "thin trading: the shown price may not be achievable for larger orders",
           "no company financials are included in this score",
@@ -1375,7 +1379,7 @@
         ],
         "invalidation": [
           "a close above 0.530 JOD",
-          "price recovering above the 50-day average (0.527)"
+          "price recovering above the 50-day average (0.526)"
         ]
       },
       "fundamentals": [
@@ -1403,6 +1407,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-07",
+          "headline": "January crude falls 2.24% to $81.29 on 7 Dec",
+          "source": "Vista Partners daily market summary",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-04",
           "headline": "Crude settles lower on 4 Dec: Brent $91.63 (-1.41%), WTI $83.15 (-1.43%)",
           "source": "The Star (Xinhua)",
@@ -1429,13 +1440,6 @@
           "source": "Arab News (Reuters)",
           "url": "https://arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
           "impact": "negative"
-        },
-        {
-          "date": "2026-11-27",
-          "headline": "Royal Jordanian runs a 'Buy One Get One Free' Black Friday fare sale for travel from 1 Dec 2026 to 31 Dec 2027",
-          "source": "LoyaltyLobby",
-          "url": "https://loyaltylobby.com/2026/11/27/royal-jordanian-buy-one-get-one-free-black-friday-sale-for-travel-december-1-2026-december-31-2027-book-november-27/",
-          "impact": "neutral"
         }
       ],
       "analysts": [],
@@ -1443,8 +1447,8 @@
         "action": "REDUCE",
         "technical_action": "REDUCE",
         "changed_reason": null,
-        "confidence": 44,
-        "thesis": "RJAL closed unchanged at 0.51 JOD on 7 Dec on almost no trading (170 shares on the OTC market). The price model stays at REDUCE: the price is 3% below a falling 50-day average, although RSI of 19 says it is already oversold. Lower oil helps fuel costs, but regional route disruptions and missing 9-month results keep the picture weak, and the thin volume makes the signal fragile.",
+        "confidence": 45,
+        "thesis": "RJAL closed unchanged at 0.51 JOD on 8 Dec on very thin OTC trade (134 shares). The price model stays at REDUCE: the price is 3% below a falling 50-day average, though RSI of 19 says it is already oversold. Crude fell another 2.2% on 7 Dec, which helps fuel costs, but missing 9-month results and the thin volume keep the signal fragile.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -1463,7 +1467,7 @@
         ],
         "invalidation": [
           "a close above 0.530 JOD",
-          "price recovering above the 50-day average (0.527)"
+          "price recovering above the 50-day average (0.526)"
         ]
       }
     },
@@ -1473,7 +1477,7 @@
       "market": "GOLD",
       "held": true,
       "data_gaps": [
-        "6 Dec close from CoinCodex while earlier closes come from Coinranking and CoinGlass",
+        "no PAXG daily close for 7 Dec on any fetchable page; latest close is 6 Dec (CoinCodex)",
         "November WGC ETF flow data not yet published"
       ],
       "currency": "JOD",
@@ -1482,7 +1486,7 @@
         "as_of": "2026-12-06",
         "source": "PAXG/USD daily close from CoinCodex (6 Dec 2026 close $3,781.70) converted to JOD per gram 24K (x0.709/31.1035); earlier closes from CoinGlass in prior runs",
         "url": "https://coincodex.com/crypto/pax-gold/historical-data",
-        "points": 261
+        "points": 260
       },
       "series": [
         [
@@ -2544,10 +2548,10 @@
           "sma20": 83.11399999999999,
           "sma50": 88.00979999999996,
           "sma200": 94.87730000000005,
-          "rsi14": 53.8961209932518,
-          "macd": -0.8654664075161662,
-          "macdSignal": -1.6485173954912118,
-          "macdHist": 0.7830509879750456,
+          "rsi14": 53.89612104291174,
+          "macd": -0.8654664060453428,
+          "macdSignal": -1.648517393328233,
+          "macdHist": 0.7830509872828904,
           "bbUpper": 87.2127464065569,
           "bbLower": 79.01525359344308,
           "bbPctB": 0.8764565667033264,
@@ -2558,12 +2562,12 @@
           "resistance": 95.51,
           "maxDrawdownPct": -30.9098712446352,
           "flatDaysPct": 1.6666666666666667,
-          "points": 261
+          "points": 260
         },
         "factors": {
           "trend": -70.85146723354069,
           "momentum": -8.614129634157344,
-          "meanReversion": -32.327696485329085,
+          "meanReversion": -32.32769660947893,
           "risk": 2.8288165249367125,
           "liquidity": 30,
           "portfolio": 30
@@ -2571,7 +2575,7 @@
         "contributions": {
           "trend": -14.170293446708138,
           "momentum": -1.2921194451236016,
-          "meanReversion": -11.31469376986518,
+          "meanReversion": -11.314693813317625,
           "risk": 0.4243224787405069,
           "liquidity": 3,
           "portfolio": 1.5
@@ -2636,6 +2640,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-08",
+          "headline": "Spot gold ends around $3,777.30 (-0.44%) ahead of the 8-9 Dec FOMC, where most markets expect a 0.25% hike; selling to raise cash amid the tech selloff",
+          "source": "Mitrade",
+          "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-retreats-below-3800-ahead-fomc",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-04",
           "headline": "Gold trims losses after weak US jobs report (payrolls fell in November); markets still expect at least two more Fed hikes",
           "source": "Trading Economics",
@@ -2662,13 +2673,6 @@
           "source": "Political.org (Reuters-style wire)",
           "url": "https://political.org/2026/12/03/gold-falls-more-than-2-as-dollar-hits-21-month-high-ahead-of-key-us-jobs-report/",
           "impact": "negative"
-        },
-        {
-          "date": "2026-12-03",
-          "headline": "Gold holds near $3,652 after a 2% jump on 2 Dec; ADP shows only 76,000 private jobs in November; markets price ~91% odds of a 25bp Fed hike on 9 Dec",
-          "source": "ANC Stock Investments (citing Reuters/CME FedWatch)",
-          "url": "https://ancstockinvestments.com/blog/2026/12/03/gold-holds-above-3650-after-adp-jobs-data/",
-          "impact": "positive"
         }
       ],
       "analysts": [],
@@ -2677,7 +2681,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 85,
-        "thesis": "Gold (PAXG) firmed to about $3,782 on 6 Dec, or 86.20 JOD per gram, extending its early-December rebound. The balanced model still reads REDUCE because the price is below falling 50- and 200-day averages and is 8% lower than 60 days ago. Markets still expect a Fed hike at this week's meeting and US CPI is due, which are the next big tests for non-yielding gold.",
+        "thesis": "No new PAXG daily close was available after 6 Dec (about $3,782, or 86.20 JOD per gram). The balanced model stays at REDUCE because the price is below falling 50- and 200-day averages. Spot gold eased to about $3,777 on 8 Dec as investors sold winners to raise cash, and most markets expect a 25bp Fed hike at the 8-9 Dec meeting, a headwind for non-yielding gold.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -2703,7 +2707,7 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "no new US close since Friday 4 Dec (run before Monday open); news not refreshed beyond the prior run"
+        "Monday 7 Dec close not yet on any fetchable price page; latest verified close is Fri 4 Dec"
       ],
       "currency": "USD",
       "price": {
@@ -3873,6 +3877,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-07",
+          "headline": "US stocks fall on 7 Dec: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49%; chip selloff as Nvidia delays its quarterly filing; markets price a 25bp Fed hike at the 8-9 Dec meeting",
+          "source": "Vista Partners daily market summary",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-04",
           "headline": "US stocks close lower on 4 Dec: S&P 500 -1.47% to 7,297.07, Nasdaq -2.37% to 24,186.78; tech sector -3.84%",
           "source": "The Star (Xinhua)",
@@ -3899,13 +3910,6 @@
           "source": "GuruFocus",
           "url": "https://www.gurufocus.com/news/9238692/asml-holding-nv-asml-shares-surge-43-what-gf-score-of-98-tells-investors",
           "impact": "positive"
-        },
-        {
-          "date": "2026-12-03",
-          "headline": "Wall Street mixed: Nasdaq +0.34%, S&P 500 +0.06% to 7,405.98, Dow -0.2%; Nvidia CEO faces Congress on China chip exports; 10-year yield near 5.07% ahead of an expected Fed hike on 9 Dec",
-          "source": "The Motley Fool via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
-          "impact": "neutral"
         }
       ],
       "analysts": [
@@ -3929,7 +3933,7 @@
         "technical_action": "REDUCE",
         "changed_reason": null,
         "confidence": 68,
-        "thesis": "ASML fell 3.3% to $1,323.35 on 4 Dec as the tech sector dropped 3.84% amid AI-spending worries and US export-restriction fears. The price model stays at REDUCE; fundamentals and analyst targets remain supportive, but the trend has not recovered.",
+        "thesis": "No Monday 7 Dec close was available yet, so the price is still Friday's $1,323.35. The price model stays at REDUCE: the price is 16% below its 50-day average after a sharp fall. Chip stocks fell again on 7 Dec (Nasdaq -1.49%) after Nvidia delayed its quarterly filing, and a Fed hike is expected on 9 Dec; analyst targets remain well above the price, but the trend has not turned.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -3957,7 +3961,7 @@
       "held": true,
       "data_gaps": [
         "current holdings count not verified",
-        "no new US close since Friday 4 Dec (run before Monday open); news not refreshed beyond the prior run"
+        "Monday 7 Dec close not yet on any fetchable price page; latest verified close is Fri 4 Dec"
       ],
       "currency": "USD",
       "price": {
@@ -5125,6 +5129,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-07",
+          "headline": "US stocks fall on 7 Dec: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49%; chip selloff as Nvidia delays its quarterly filing; markets price a 25bp Fed hike at the 8-9 Dec meeting",
+          "source": "Vista Partners daily market summary",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-04",
           "headline": "US stocks close lower on 4 Dec: S&P 500 -1.47% to 7,297.07, Nasdaq -2.37% to 24,186.78; tech sector -3.84%",
           "source": "The Star (Xinhua)",
@@ -5151,13 +5162,6 @@
           "source": "The Motley Fool via Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
           "impact": "neutral"
-        },
-        {
-          "date": "2026-12-02",
-          "headline": "S&P 500 flat (-0.04%), Nasdaq -0.45%; chip index -2.6% and 10-year yield ~5.08%; energy ETF +0.9%",
-          "source": "The Company Chronicle",
-          "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026",
-          "impact": "negative"
         }
       ],
       "analysts": [],
@@ -5166,7 +5170,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 62,
-        "thesis": "HLAL fell 2.4% to $66.45 on 4 Dec with the broad tech selloff (S&P 500 -1.47%, Nasdaq -2.37%). The balanced model stays at HOLD: the longer trend is intact but short-term momentum has cooled and a Fed hike is expected next week.",
+        "thesis": "No Monday 7 Dec close was available yet, so the price is still Friday's $66.45. The balanced model stays at HOLD: the price is 7% below its 50-day average but still near its 200-day average. The broad market fell again on 7 Dec (S&P 500 -1.02%) in a chip-led selloff, and a 25bp Fed hike is priced for 9 Dec.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -5192,7 +5196,7 @@
       "held": true,
       "data_gaps": [
         "holdings count and Sharia advisor not verified",
-        "no new US close since Friday 4 Dec (run before Monday open); news not refreshed beyond the prior run"
+        "Monday 7 Dec close not yet on any fetchable price page; latest verified close is Fri 4 Dec"
       ],
       "currency": "USD",
       "price": {
@@ -6353,6 +6357,13 @@
       ],
       "news": [
         {
+          "date": "2026-12-07",
+          "headline": "US stocks fall on 7 Dec: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49%; chip selloff as Nvidia delays its quarterly filing; markets price a 25bp Fed hike at the 8-9 Dec meeting",
+          "source": "Vista Partners daily market summary",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-04",
           "headline": "US stocks close lower on 4 Dec: S&P 500 -1.47% to 7,297.07, Nasdaq -2.37% to 24,186.78; tech sector -3.84%",
           "source": "The Star (Xinhua)",
@@ -6379,13 +6390,6 @@
           "source": "The Motley Fool via Yahoo Finance",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-220555628.html",
           "impact": "neutral"
-        },
-        {
-          "date": "2026-12-02",
-          "headline": "S&P 500 flat (-0.04%), Nasdaq -0.45%; chip index -2.6% and 10-year yield ~5.08%; energy ETF +0.9%",
-          "source": "The Company Chronicle",
-          "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026",
-          "impact": "negative"
         }
       ],
       "analysts": [],
@@ -6394,7 +6398,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 51,
-        "thesis": "SPUS fell 2.3% to $54.40 on 4 Dec as the S&P 500 lost 1.47% and tech dropped 3.84%. The balanced model stays at HOLD: the longer trend is intact, but the fund is concentrated in large tech names, which drove the selloff.",
+        "thesis": "No Monday 7 Dec close was available yet, so the price is still Friday's $54.40. The balanced model stays at HOLD: the price is 6% below its 50-day average but near its 200-day average. The fund is concentrated in large tech names, which led another selloff on 7 Dec (S&P 500 -1.02%), and a Fed hike is expected on 9 Dec.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
@@ -6419,7 +6423,7 @@
       "market": "US",
       "held": true,
       "data_gaps": [
-        "no new US close since Friday 4 Dec (run before Monday open); news not refreshed beyond the prior run"
+        "Monday 7 Dec close not yet on any fetchable price page; latest verified close is Fri 4 Dec"
       ],
       "currency": "USD",
       "price": {
@@ -7580,6 +7584,20 @@
       ],
       "news": [
         {
+          "date": "2026-12-07",
+          "headline": "January crude falls 2.24% to $81.29 on 7 Dec",
+          "source": "Vista Partners daily market summary",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+          "impact": "negative"
+        },
+        {
+          "date": "2026-12-07",
+          "headline": "US stocks fall on 7 Dec: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49%; chip selloff as Nvidia delays its quarterly filing; markets price a 25bp Fed hike at the 8-9 Dec meeting",
+          "source": "Vista Partners daily market summary",
+          "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
+          "impact": "negative"
+        },
+        {
           "date": "2026-12-04",
           "headline": "Crude settles lower on 4 Dec: Brent $91.63 (-1.41%), WTI $83.15 (-1.43%)",
           "source": "The Star (Xinhua)",
@@ -7599,20 +7617,6 @@
           "source": "OilPrice.com",
           "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
           "impact": "positive"
-        },
-        {
-          "date": "2026-12-02",
-          "headline": "Oil jumps over $4 after three tankers hit naval mines leaving the Strait of Hormuz; Brent $95.08, WTI $86.74; Exxon targets ~5m boe/d upstream output in 2027",
-          "source": "Arab News (Reuters)",
-          "url": "https://arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
-          "impact": "positive"
-        },
-        {
-          "date": "2026-12-01",
-          "headline": "ExxonMobil 2027 guidance: ~5m boe/d production, cash capex $28-30bn, $20bn buybacks; reaffirms 2030 plans",
-          "source": "ExxonMobil",
-          "url": "https://investor.exxonmobil.com/company-information/press-releases/detail/1218/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
-          "impact": "positive"
         }
       ],
       "analysts": [
@@ -7629,7 +7633,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 64,
-        "thesis": "XOM closed at $162.30 on 4 Dec, flat on the week, while Brent eased to $91.63. The balanced model holds at HOLD: oil stays elevated on Hormuz tanker risks, but record US output and a possible 2027 surplus cap the upside.",
+        "thesis": "No Monday 7 Dec close was available yet, so the price is still Friday's $162.30. The balanced model stays at HOLD. Crude fell 2.24% to $81.29 on 7 Dec, which weighs on near-term earnings sentiment, while Hormuz tanker risks and 2027 production growth guidance support the longer view.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
