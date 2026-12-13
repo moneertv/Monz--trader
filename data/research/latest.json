@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T12:43:17.568Z",
+  "generated_at": "2026-12-13T12:43:26.852Z",
   "generator": "Monz Trader scheduled research (trader-skill)",
   "disclaimer": "Research summary built from cited public sources and a rules-based price model. Not financial advice.",
   "assets": [
@@ -700,7 +700,7 @@
         "technical_action": "HOLD",
         "changed_reason": null,
         "confidence": 41,
-        "thesis": "JOPH closed at 14.10→14.14 JOD on Sunday 13 Dec (+0.3%), 1.4% above its 50-day average (13.94) and well above the 20-day (13.47). The trend model stays at HOLD: the bounce continues (RSI 63) but the 20-day average is still below a falling 50-day, so a proper uptrend has not formed. Fundamentals are solid but softer (9M 2026 net profit JOD 315m vs 418m a year ago), and last week's oil slide should ease energy and freight costs.",
+        "thesis": "JOPH closed at 14.14 JOD on Sunday 13 Dec (+0.04 from 14.10), 1.4% above its 50-day average (13.94) and well above the 20-day (13.47). The trend model stays at HOLD: the bounce continues (RSI 63) but the 20-day average is still below a falling 50-day, so a proper uptrend has not formed. Fundamentals are solid but softer (9M 2026 net profit JOD 315m vs 418m a year ago), and last week's oil slide should ease energy and freight costs.",
         "levels": {
           "entryLow": null,
           "entryHigh": null,
