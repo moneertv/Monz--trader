@@ -5,5 +5,5 @@
   "US:ASML": "REDUCE",
   "US:HLAL": "HOLD",
   "US:SPUS": "HOLD",
-  "US:XOM": "HOLD"
+  "US:XOM": "ACCUMULATE"
 }
