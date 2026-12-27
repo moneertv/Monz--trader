@@ -2,7 +2,7 @@
   "ASE:JOPH": "ACCUMULATE",
   "ASE:RJAL": "REDUCE",
   "GOLD:GLOBAL": "HOLD",
-  "US:ASML": "SELL",
+  "US:ASML": "REDUCE",
   "US:HLAL": "HOLD",
   "US:SPUS": "HOLD",
   "US:XOM": "HOLD"
